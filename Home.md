@@ -1,1 +1,1 @@
-Welcome to the Phile wiki!
+Please see the [pages](https://github.com/PhileCMS/Phile/wiki/_pages).
