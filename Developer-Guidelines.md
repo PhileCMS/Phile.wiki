@@ -1,0 +1,17 @@
+## Coding Guidelines
+coming soon...
+
+## Patch / Pull Request Guidelines
+Each pull request has to be reviewed by two other people. if the pull request is reviewed by at least two people (give +1 in the comments), one of the maintainer will accept the request and merge it into the core.
+The maintainers also has a veto, in cases where the code structure is not ok or an other pull request will add the same feature. To avoid inconsistencies, looking to the [wiki](Feature-Requests) if someone else is already working on a feature, before you start by your self. lets talk to each other, to improve PhileCMS.
+
+For each pull request please use one of the following prefix:
+
+### [FEATURE]
+If you implement a new feature, please use this prefix in the title of the pull request.
+
+### [BUGFIX]
+If you fix any bug, pleaser use this prefix in the title of the pull request.
+If you fix a already documented bug, pleaser refer to the issue in the issuetracker.
+
+
