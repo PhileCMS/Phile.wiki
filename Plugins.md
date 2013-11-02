@@ -1,7 +1,7 @@
 ### Plugin Repository
 We develop a lot of plugins for Phile and create a repository for each plugin, you find all our plugins [here](https://github.com/PhileCMS). If you create a plugin and like to share it with us and the community, feel free to add a link to your repository on this page.
 
-#### Phile Core Plugins (maintained by Core-Team)
+#### Phile Core Plugins (maintained by the Core-Team)
 
 * [Twig-Filters-Plugin](https://github.com/PhileCMS/Twig-Filters-Plugin)
 * [Sundown-Parser-Plugin](https://github.com/PhileCMS/Sundown-Parser-Plugin)
