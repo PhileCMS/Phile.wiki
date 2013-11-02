@@ -1,9 +1,10 @@
-Phile would love to keep backwards compatibility with Pico plugins.
+## Plugin Repository
+We develop a lot of plugins for Phile and create a repository for each plugin, you find all our plugins [here](https://github.com/PhileCMS). If you create a plugin and like to share it with us and the community, feel free to add a link to your repository on this page.
 
-Phile Plugins (*plugins that only work on Phile*)
+## Phile Core Plugins (maintained by Core-Team)
 
-* *add one...*
+* [Twig-Filters-Plugin](https://github.com/PhileCMS/Twig-Filters-Plugin)
+* [Sundown-Parser-Plugin](https://github.com/PhileCMS/Sundown-Parser-Plugin)
 
-Pico Plugins (*plugins that work on Pico but also work on Phile*)
-
-* *add one...*
+## Other Phile Plugins (maintained by community member)
+* **feel free to add your own plugins**
