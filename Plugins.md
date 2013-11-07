@@ -6,6 +6,9 @@ We develop a lot of plugins for Phile and create a repository for each plugin, y
 * [Twig-Filters-Plugin](https://github.com/PhileCMS/Twig-Filters-Plugin)
 * [Sundown-Parser-Plugin](https://github.com/PhileCMS/Sundown-Parser-Plugin)
 * [Phile XML Sitemap-Plugin](https://github.com/PhileCMS/phileXMLSitemap)
+* Phile-Parser-Markdown (default markdown parser, part of the core)
+* Phile-Template-Twig (default template engine, part of the core)
+* Phile-PHP Fast Cache (default cache engine, part of the core)
 
 #### Other Phile Plugins (maintained by community member)
 * **feel free to add your own plugins**
