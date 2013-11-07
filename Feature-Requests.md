@@ -1,6 +1,7 @@
 please write down any kind of feature you are missing. any people can vote for a feature, simply add a +1 or increase counter for the feature. If you will start working on an feature, please move the feature into the "features in progress" section and link your github profile, to make it possible to contact you.
 
 ## Ideas for features
+* more documentation :)
 * better navigation concept: e.g. multi level navigations, navigation templates
 * allow Markdown configuration. e.g set in config
 
