@@ -5,12 +5,14 @@ please write down any kind of feature you are missing. any people can vote for a
 * allow Markdown configuration. e.g set in config
 
 ## Approved features
+
+## features in progress
+
+## features done
 * code refactoring: rework the plugin handling and hooking system [@NeoBlack](https://github.com/NeoBlack/)
 * optimize performance: e.g. do not parse content in get_pages call [@NeoBlack](https://github.com/NeoBlack/)
-* optimize performance: use singleton classes for objects like a page [@NeoBlack](https://github.com/NeoBlack/)
 * code refactoring: build model and repository classes for objects like pages [@NeoBlack](https://github.com/NeoBlack/)
 * code refactoring: code cleanup for Pico::__construct() split of in some init methods [@NeoBlack](https://github.com/NeoBlack/)
 * code refactoring: use a registry pattern instead of "passing by reference" e.g. for template engine [@NeoBlack](https://github.com/NeoBlack/)
-
-## features in progress
-* multiple column/block support see https://github.com/NeoBlack/Pico/tree/feature/multiColumnSupport [@NeoBlack](https://github.com/NeoBlack/)
+* multiple column/block support see https://github.com/NeoBlack/Pico/tree/feature/multiColumnSupport [@NeoBlack](https://github.com/NeoBlack/) **this is done by template engines**
+* optimize performance: use singleton classes for objects like a page [@NeoBlack](https://github.com/NeoBlack/)
