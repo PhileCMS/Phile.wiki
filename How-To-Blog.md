@@ -19,7 +19,7 @@ Template: post
 Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 ```
 
-### Navigation For Blog
+### Navigation And "The Loop"
 
 To control the pages that show in the navigation, use meta tags. The following example uses the `page.meta.date` attribute. But you can really use anything. A better choice would be checking the `page.meta.template` attribute because the actual blog view will be different than the blog roll page.
 
@@ -34,7 +34,7 @@ To control the pages that show in the navigation, use meta tags. The following e
 </ul>
 ```
 
-You can also use this kind of loop:
+You can also use this kind of loop for a blog roll. The following code would be considered "the loop" for your blog:
 
 ```html
 {# only show the pages that use a template -- only posts have a template == 'post' #}
