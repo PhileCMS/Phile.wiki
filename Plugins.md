@@ -5,6 +5,7 @@ We develop a lot of plugins for Phile and create a repository for each plugin, y
 
 * [Twig-Filters-Plugin](https://github.com/PhileCMS/Twig-Filters-Plugin)
 * [Sundown-Parser-Plugin](https://github.com/PhileCMS/Sundown-Parser-Plugin)
+* [Textile-Parser-Plugin](https://github.com/PhileCMS/Textile-Parser-Plugin)
 * [Phile XML Sitemap-Plugin](https://github.com/PhileCMS/phileXMLSitemap)
 * [Phile-Template-Smarty](https://github.com/PhileCMS/phileTemplateSmarty)
 * [Phile-Template-Lex](https://github.com/PhileCMS/phileTemplateLex)
