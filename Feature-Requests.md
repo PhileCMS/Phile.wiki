@@ -4,6 +4,7 @@ please write down any kind of feature you are missing. any people can vote for a
 * more documentation :) +1
 * better navigation concept: e.g. multi level navigations, navigation templates
 * allow Markdown configuration. e.g set in config
+* not a *feature*, but perhaps replace the masterfile README.MD with something less Pico-comparative. Phile can stand on its own (with attribution, of course.)
 
 ## Approved features
 
