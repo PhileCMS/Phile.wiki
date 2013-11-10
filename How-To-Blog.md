@@ -119,3 +119,14 @@ Here is a trick to get access to Phile variables in your javascript.
 ```
 
 Now you can access `window.Phile` and see some of the settings and constants.
+
+### Ajax Demo
+
+Here is a simple demo of using the above settings to make an ajax call (using jQuery) to some other content:
+
+```javascript
+$.get(Phile.base_url + '/sub/page', function(data) {
+  // print out the HTML for parsed sub/page file
+  console.log(data);
+});
+```
