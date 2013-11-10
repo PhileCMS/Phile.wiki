@@ -45,7 +45,7 @@ You can also use this kind of loop for a blog roll. The following code would be 
   <span class="post-date"><em>{{ page.meta.date|date(config.date_format) }}</em></span><br>
   <span class="post-category"><em>{{ page.meta.category }}</em></span><br>
   <span class="post-keywords"><em>{{ page.meta.keywords }}</em></span><br>
-  {# remove the formatting and limit the string to 10 characters #}
+  {# remove the formatting and limit the string to 100 characters #}
   <p>{{ page.content|striptags|slice(0, 100) }}...</p>
 </article>
 {% endif %}
