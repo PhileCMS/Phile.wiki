@@ -89,7 +89,36 @@ Or if there was an image in the theme:
 
 ### Splitting Content
 
-[COMING SOON]
+There are a couple ways to split content. The reasons you might want to do that is for things like sidebars, widgets, accordions, tabbed panes, column content, etc.
+
+Here is a demo of how to split content without plugins:
+
+```markdown
+### Section 1
+
+Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+<hr>
+
+### Section 2
+
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+```
+
+Now in your HTML you can split at that `<hr>` tag:
+
+```html
+<div class="column-1">
+  {{ content|split('<hr>')[0] }}
+</div>
+<div class="column-2">
+  {{ content|split('<hr>')[1] }}
+</div>
+```
+
+The `<hr>` tag is not the special thing here. The `split` filter in Twig is the special function. You can use any tag or made-up tag (how about <split>?) to do this.
+
+This can even be done across different partials or be conditial based on some meta tag.
 
 ### Javascript Constants
 
