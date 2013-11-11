@@ -116,7 +116,7 @@ Now in your HTML you can split at that `<hr>` tag:
 </div>
 ```
 
-The `<hr>` tag is not the special thing here. The `split` filter in Twig is the special function. You can use any tag or made-up tag (how about <split>?) to do this.
+The `<hr>` tag is not the special thing here. The `split` filter in Twig is the special function. You can use any tag or made-up tag (how about `<split>`?) to do this.
 
 This can even be done across different partials or be conditial based on some meta tag.
 
