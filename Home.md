@@ -5,3 +5,9 @@ We have categorized the pages and prefixed with some keywords, to make it easy t
 * [COMMUNITY] this pages list additional information
 * [DEVELOPER] this pages has a lot of information for developers
 * [HOW TO] with this prefix we marked how-tos and tutorials
+
+Special thanks goes out to these folks. Without their contributions to the open source community, PhileCMS would not be what it is today.
+
+* [Gilbert Pellegrom](https://github.com/gilbitron) - original author of [pico](https://github.com/gilbitron/Pico) which is the base of PhileCMS
+* [James Doyle](https://github.com/james2doyle) - great ideas, code a lot of plugins and worked on the core
+* [Frank Nägler](https://github.com/NeoBlack) - refactoring of the core and introducing OOP concepts
