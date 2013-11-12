@@ -3,8 +3,8 @@ please write down any kind of feature you are missing. any people can vote for a
 ## Ideas for features
 * more documentation :) +2
 * better navigation concept: e.g. multi level navigations, navigation templates
-* allow Markdown configuration. e.g set in config
 * not a *feature*, but perhaps replace the masterfile README.MD with something less Pico-comparative. Phile can stand on its own (with attribution, of course.)
+ * maybe I don't understand you, but the README.md file is for github
 
 ## Approved features
 
@@ -18,3 +18,4 @@ please write down any kind of feature you are missing. any people can vote for a
 * code refactoring: use a registry pattern instead of "passing by reference" e.g. for template engine [@NeoBlack](https://github.com/NeoBlack/)
 * multiple column/block support see https://github.com/NeoBlack/Pico/tree/feature/multiColumnSupport [@NeoBlack](https://github.com/NeoBlack/) **this is done by template engines**
 * optimize performance: use singleton classes for objects like a page [@NeoBlack](https://github.com/NeoBlack/)
+* allow Markdown configuration. e.g set in config (DONE, parse can be replaced by plugin and the config can be overwritten)
