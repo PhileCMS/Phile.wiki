@@ -11,6 +11,7 @@ We develop a lot of plugins for Phile and create a repository for each plugin, y
 * [Phile-Template-Smarty](https://github.com/PhileCMS/phileTemplateSmarty)
 * [Phile-Template-Lex](https://github.com/PhileCMS/phileTemplateLex)
 * [Phile Content Variables](https://github.com/PhileCMS/phileContentVariables)
+* [Phile Parsedown Parser](https://github.com/PhileCMS/phileParserParsedown)
 * Phile-Parser-Markdown (default markdown parser, part of the core)
 * Phile-Template-Twig (default template engine, part of the core)
 * Phile-PHP Fast Cache (default cache engine, part of the core)
