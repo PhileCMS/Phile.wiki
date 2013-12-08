@@ -2,7 +2,7 @@ please write down any kind of feature you are missing. any people can vote for a
 
 ## Ideas for features
 * more documentation :) +2
-* better navigation concept: e.g. multi level navigations, navigation templates
+* better navigation concept: e.g. multi level navigations, navigation templates +1
 * not a *feature*, but perhaps replace the masterfile README.MD with something less Pico-comparative. Phile can stand on its own (with attribution, of course.)
  * maybe I don't understand you, but the README.md file is for github
 
