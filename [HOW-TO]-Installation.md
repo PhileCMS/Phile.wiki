@@ -35,3 +35,31 @@ NameVirtualHost *:80 # if needed
 ```
 127.0.0.1 phile.demo
 ```
+
+#### Permissions
+
+Make sure you have full privileges on the cache folders.
+
+Own the temp/cache folder
+
+```shell
+chmod 777 temp/cache
+```
+
+Own the lib/cache folder
+
+```shell
+chmod 777 lib/cache
+```
+
+The temp/cache is needed for the [philePhpFastCache](https://github.com/PhileCMS/Phile/tree/master/plugins/philePhpFastCache). The lib/cache is needed for [phileTemplateTwig](https://github.com/PhileCMS/Phile/tree/master/plugins/phileTemplateTwig).
+
+#### Development
+
+You can turn [debug to true](https://github.com/PhileCMS/Phile/blob/master/plugins/phileTemplateTwig/config.php#L6) when building a theme. It exposes the [dump()](http://twig.sensiolabs.org/doc/functions/dump.html) function in Twig.
+
+#### Production
+
+Keep the [philePhpFastCache plugin](https://github.com/PhileCMS/Phile/blob/master/default_config.php#L24) is enabled. This caches page requests. Which will decrease server load immensely.
+
+Make sure you turn the [Twig cache](https://github.com/PhileCMS/Phile/blob/master/plugins/phileTemplateTwig/config.php#L4) on during production. This will greatly increase the speed of your site.
