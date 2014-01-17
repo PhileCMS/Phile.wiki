@@ -6,6 +6,10 @@ We have categorized the pages and prefixed with some keywords, to make it easy t
 * [DEVELOPER] this pages has a lot of information for developers
 * [HOW TO] with this prefix we marked how-tos and tutorials
 
+#### Test Page
+
+You can download the [markdown test file](http://daringfireball.net/projects/markdown/syntax.text) from the site of John Gruber (the creator of markdown) or you can use [this base file](https://gist.github.com/james2doyle/6540193) that was taken from the fantastic [Mou Markdown editor](http://mouapp.com/). Use these files to style the content pages of your theme.
+
 Special thanks goes out to these folks. Without their contributions to the open source community, PhileCMS would not be what it is today.
 
 * [Gilbert Pellegrom](https://github.com/gilbitron) - original author of [pico](https://github.com/gilbitron/Pico) which is the base of PhileCMS
