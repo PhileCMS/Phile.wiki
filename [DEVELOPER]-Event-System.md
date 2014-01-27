@@ -8,6 +8,8 @@ To register your plugin for an event, you only need to call a static method in y
 
 With this line of code, you register your plugin for the event with the name "before_render".
 
-The second important step is to implement the interface `\Phile\EventObserverInterface`. This interface define only one method: `public function on($eventKey, $data = null)`. These method will be called from the event system to notify your plugin about an event. We have added an example plugin in the core, please look at the `PhileDemoPlugin` in the folder `plugins/phileDemoPlugin`.
+The second important step is to implement the interface `\Phile\EventObserverInterface`. This interface define only one method: `public function on($eventKey, $data = null)`. These method will be called from the event system to notify your plugin about an event. We have added an example plugin in the core, please look at the [`PhileDemoPlugin`][demo-link] in the folder `plugins/phileDemoPlugin`.
 
 You can find a list of all triggered events on the startpage of the demo pages after installing Phile.
+
+[demo-link]:https://github.com/PhileCMS/Phile/blob/master/plugins/phileDemoPlugin/plugin.php
