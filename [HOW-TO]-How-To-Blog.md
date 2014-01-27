@@ -8,7 +8,7 @@ The following instructions are assuming you are using the default Phile installa
 
 ### Organizing Content
 
-Here is the typical way that content files work in Phile:
+**IMPORTANT**: Here is the typical way that content files work in Phile:
 
 | Path                              | URL                       |
 | ----------------------------------|:--------------------------|
@@ -74,7 +74,7 @@ The `<hr>` tag is not the special thing here. The `split` filter in Twig is the 
 
 This can even be done across different partials or be conditial based on some meta tag.
 
-### Javascript Constants
+### JavaScript Constants
 
 Here is a trick to get access to Phile variables in your javascript.
 
