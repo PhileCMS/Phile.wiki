@@ -1,6 +1,6 @@
 #### Requirements
 
-To run Phile requires PHP 5.3.0+. If you're running Apache, _mod\_rewrite_ must be enabled.
+To run Phile requires PHP 5.3.0+. If you're running Apache, *mod\_rewrite* must be enabled.
 
 #### Installation - Method One: the easy way
 
