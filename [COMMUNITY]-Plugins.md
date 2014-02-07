@@ -18,4 +18,8 @@ We develop a lot of plugins for Phile and create a repository for each plugin, y
 
 #### Other Phile Plugins (maintained by community member)
 * [Phile Customize Links Plugin](https://github.com/Jecomire/phileCustomizeLinks) -- add `rel` and `target` attributes to external links (`a` tags)
+* [PhileTableOfContents](https://github.com/pschmitt/phileTableOfContents) -- Generate a table of contents
+* [PhileAnalytics](https://github.com/pschmitt/phileAnalytics) -- Google Analytics code
+* [PhileTags](https://github.com/pschmitt/phileTags) -- Add Hashtags to your content
+* [PhileUsers](https://github.com/pschmitt/phileUsers) -- Users and rights management
 * **feel free to add your own plugins**
