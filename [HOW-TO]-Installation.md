@@ -36,6 +36,10 @@ NameVirtualHost *:80 # if needed
 127.0.0.1 phile.demo
 ```
 
+#### EncryptionKey
+
+You must set the [encryptionKey](https://github.com/PhileCMS/Phile/blob/master/config.php#L8) value in the config to a non-empty string. There is a [generator.php](https://github.com/PhileCMS/Phile/blob/master/generator.php) file that, when run, will generate a random string for you.
+
 #### Permissions
 
 Make sure you have full privileges on the cache folders.
