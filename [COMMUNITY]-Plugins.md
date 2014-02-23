@@ -20,7 +20,6 @@ We develop a lot of plugins for Phile and create a repository for each plugin, y
 * Phile-PHP Fast Cache (default cache engine, part of the core)
 
 #### Other Phile Plugins (maintained by community member)
-* [Phile Customize Links Plugin](https://github.com/Jecomire/phileCustomizeLinks) -- add `rel` and `target` attributes to external links (`a` tags)
 * [PhileTableOfContents](https://github.com/pschmitt/phileTableOfContents) -- Generate a table of contents
 * [PhileAnalytics](https://github.com/pschmitt/phileAnalytics) -- Google Analytics code
 * [PhilePiwik](https://github.com/pschmitt/philePiwik) -- Configurable Piwik plugin (js + img tracking)
