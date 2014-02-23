@@ -7,3 +7,4 @@ Here's an active list of sites who are using Phile CMS. If you are using Phile C
 - [callsteamersfirst.com](http://callsteamersfirst.com) by [WARPAINT Media](http://warpaintmedia.ca)
 - [textbooksforchange.ca](http://textbooksforchange.ca) by [WARPAINT Media](http://warpaintmedia.ca)
 - [bitthinker.com](http://bitthinker.com/blog/) by Christian Evans
+- [H@ckety Flippy](http://hacketyflippy.be/) by [Stijn-Flipper](https://github.com/Stijn-Flipper)
