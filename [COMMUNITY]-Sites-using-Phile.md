@@ -8,3 +8,4 @@ Here's an active list of sites who are using Phile CMS. If you are using Phile C
 - [textbooksforchange.ca](http://textbooksforchange.ca) by [WARPAINT Media](http://warpaintmedia.ca)
 - [Zen Notes](http://bitthinker.com/blog/) by Christian Evans
 - [H@ckety Flippy](http://hacketyflippy.be/) by [Stijn-Flipper](https://github.com/Stijn-Flipper)
+- [jacmgr phile blog](http://www.jhinline.com/philecms/three/) by jacmgr
