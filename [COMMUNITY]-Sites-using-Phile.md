@@ -9,3 +9,4 @@ Here's an active list of sites who are using Phile CMS. If you are using Phile C
 - [Zen Notes](http://bitthinker.com/blog/) by Christian Evans
 - [H@ckety Flippy](http://hacketyflippy.be/) by [Stijn-Flipper](https://github.com/Stijn-Flipper)
 - [jacmgr phile blog](http://www.jhinline.com/philecms/three/) by jacmgr
+- [jacmgr personal blog](http://www.jhinline.com/urichip/index) by jacmgr
