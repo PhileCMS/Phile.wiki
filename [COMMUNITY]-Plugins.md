@@ -15,6 +15,7 @@ We develop a lot of plugins for Phile and create a repository for each plugin, y
 * [Phile Markdown Extra Extended](https://github.com/PhileCMS/phileMarkdownExtraExtended)
 * [Phile Twig Shuffle](https://github.com/PhileCMS/phileTwigShuffle)
 * [Phile Inline Image](https://github.com/PhileCMS/phileInlineImage)
+* [Phile Render](https://github.com/PhileCMS/phileRender)
 * Phile-Parser-Markdown (default markdown parser, part of the core)
 * Phile-Template-Twig (default template engine, part of the core)
 * Phile-PHP Fast Cache (default cache engine, part of the core)
