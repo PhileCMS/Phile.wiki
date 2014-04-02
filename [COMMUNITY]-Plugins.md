@@ -27,4 +27,5 @@ We develop a lot of plugins for Phile and create a repository for each plugin, y
 * [PhilePiwik](https://github.com/pschmitt/philePiwik) -- Configurable Piwik plugin (js + img tracking)
 * [PhileTags](https://github.com/pschmitt/phileTags) -- Add Hashtags to your content
 * [PhileUsers](https://github.com/pschmitt/phileUsers) -- Users and rights management
+* [Phile Custom Post Preview](https://github.com/Jecomire/phileCustomPostPreview) -- Allow to customize length of the post-preview text (mainly useful for blog)
 * **feel free to add your own plugins**
