@@ -11,20 +11,20 @@ You can override the default Phile settings (and add your own custom settings) b
 
 #### Installation - Method Two: the nerd way
 
-1. Install composer
+Install composer
 
 ```shell
 curl -s https://getcomposer.org/installer | php
 ```
 
-2. Go to your htdocs directory and download the PhileCMS base distribution with all the dependencies:
+Go to your htdocs directory and download the PhileCMS base distribution with all the dependencies:
 
 ```shell
 cd /your/htdocs/
 php /path/to/composer.phar create-project phile-cms/phile
 ```
 
-3. Set up a virtual host inside your apache.conf, and then restart apache:
+Set up a virtual host inside your apache.conf, and then restart apache:
 
 ```apache
 NameVirtualHost *:80 # if needed
@@ -35,7 +35,7 @@ NameVirtualHost *:80 # if needed
 </VirtualHost>
 ```
 
-4. Add an entry to `/etc/hosts`:
+Add an entry to `/etc/hosts`:
 
 ```shell
 127.0.0.1 phile.demo
