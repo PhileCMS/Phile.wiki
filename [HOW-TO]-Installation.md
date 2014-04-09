@@ -9,6 +9,8 @@ To run Phile requires PHP 5.3.0+. If you're running Apache, *mod\_rewrite* must 
 
 You can override the default Phile settings (and add your own custom settings) by editing config.php in the root Phile directory. The `config.php` file lists all of the settings and their defaults. To override a setting simply uncomment it in `config.php` and set your custom value.
 
+Make sure you have an [.htaccess](https://github.com/PhileCMS/Phile/blob/master/.htaccess) file in the root of your phile installation.
+
 #### Installation - Method Two: the nerd way
 
 Install composer
