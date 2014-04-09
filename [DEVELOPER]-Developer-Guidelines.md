@@ -1,8 +1,8 @@
-## Coding Guidelines
+### Coding Guidelines
 
 coming soon...
 
-## Patch / Pull Request Guidelines
+### Patch / Pull Request Guidelines
 
 Each pull request has to be reviewed by two other people. if the pull request is reviewed by at least two people (give +1 in the comments), one of the maintainer will accept the request and merge it into the core.
 The maintainers also has a veto, in cases where the code structure is not ok or an other pull request will add the same feature.
@@ -11,11 +11,11 @@ To avoid inconsistencies, looking to the [wiki](https://github.com/PhileCMS/Phil
 
 For each pull request please use one of the following prefix:
 
-### [FEATURE]
+#### [FEATURE]
 
 If you implement a new feature, please use this prefix in the title of the pull request.
 
-### [BUGFIX]
+#### [BUGFIX]
 
 If you fix any bug, please use this prefix in the title of the pull request.
 
