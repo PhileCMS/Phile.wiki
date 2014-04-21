@@ -1,6 +1,7 @@
 Here's an active list of sites who are using Phile CMS. If you are using Phile CMS, please let us know.
 
 - [ohdoylerules.com](http://ohdoylerules.com) by James Doyle
+- [frank-naegler.de](http://www.frank-naegler.de) by Frank Nägler
 - [eyesonrichmond.com](http://eyesonrichmond.com) by [WARPAINT Media](http://warpaintmedia.ca)
 - [theboomboxbakeshop.com](http://theboomboxbakeshop.com) by [WARPAINT Media](http://warpaintmedia.ca)
 - [michaelhale.ca](http://michaelhale.ca) by [WARPAINT Media](http://warpaintmedia.ca)
