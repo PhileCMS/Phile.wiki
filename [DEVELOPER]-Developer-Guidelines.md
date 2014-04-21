@@ -20,3 +20,15 @@ If you implement a new feature, please use this prefix in the title of the pull 
 If you fix any bug, please use this prefix in the title of the pull request.
 
 If you fix a already documented bug, pleaser refer to the issue in the issuetracker.
+
+#### GIT Commit Message Template
+please use the following GIT commit message template, for any pullrequest
+
+    [BUGFIX|FEATURE|TASK] Short summary of changes introduced by this patch
+    
+    More detailed explanatory text, if necessary.
+    
+    Resolves: #12345 (refer to github issue number)
+    Documentation: #12346 (refer to github issue number, where a documentation is available)
+    Releases: 0.9.3 (this should be the next version number, please ask the core developer before you fill in this information or leave it blank
+    Related: #1234, #1235 list here all related github issue numbers
