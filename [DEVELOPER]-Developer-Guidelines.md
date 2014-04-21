@@ -22,7 +22,15 @@ If you fix any bug, please use this prefix in the title of the pull request.
 If you fix a already documented bug, pleaser refer to the issue in the issuetracker.
 
 #### GIT Commit Message Template
-please use the following GIT commit message template, for any pullrequest
+please use the following GIT commit message template, for any pullrequest.
+
+You can use a custom template for getting the commit message faster done.
+
+All you need is the template below and the command
+
+    git config --global commit.template .gitmessage.txt
+
+we have added the .gitmessage.txt file to the root of the project.
 
     [BUGFIX|FEATURE|TASK] Short summary of changes introduced by this patch
     
