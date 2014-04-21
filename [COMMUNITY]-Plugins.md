@@ -6,6 +6,7 @@ We develop a lot of plugins for Phile and create a repository for each plugin, y
 * Phile-Parser-Markdown (default markdown parser, part of the core)
 * Phile-Template-Twig (default template engine, part of the core)
 * Phile-PHP Fast Cache (default cache engine, part of the core)
+* Phile-Parse-Meta (default meta parsing engine, part of the core)
 * [Twig-Filters-Plugin](https://github.com/PhileCMS/Twig-Filters-Plugin)
 * [Sundown-Parser-Plugin](https://github.com/PhileCMS/Sundown-Parser-Plugin)
 * [Textile-Parser-Plugin](https://github.com/PhileCMS/Textile-Parser-Plugin)
