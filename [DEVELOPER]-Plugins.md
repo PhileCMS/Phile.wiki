@@ -1,7 +1,8 @@
 The new plugin concept of Phile is a little bit different to pico, but also easy to understand. A lot of logic follows the concept **convention over configuration**, so please read the following list of conventions.
 
 ## Plugins since version 1.0.0
-* Your Plugin need an own vendor folder and package folder under the `plugins/` folder
+
+* Your Plugin requires it's own vendor folder and package folder under the `plugins/` folder
   * The name of the vendor folder must be lowercase like `mycompany`
   * The name of the package folder must be lowerCamelCase like `myCoolPlugin`
 * The class name of your plugin is `Plugin` but it lives in an own namespace like `Phile\Plugin\Mycompany\MyCoolPlugin`
@@ -17,14 +18,17 @@ namespace Phile\Plugin\Mycompany\MyCoolPlugin;
 
 class Plugin extends \Phile\Plugin\AbstractPlugin implements \Phile\Gateway\EventObserverInterface {}
 ```
+
 For an example of all these conventions, take a look at the [example plugin](https://github.com/PhileCMS/Phile/tree/release/1.0.0/plugins/phile/demoPlugin)
 
 ### composer.json
+
 We recommend to create a `composer.json` file for each plugin. we have created a composer installer for plugins, which make it easy to install plugins in the correct folder by a single line of code:
 
 ```bash
 composer require mycompany/my-cool-plugin:dev-master
 ```
+
 here is an example `composer.json` file which must be located in the root of your repository, if you add a `composer.json` file to your repository please also add your repository to [Packagist.org](https://packagist.org/)
 
 ```json
@@ -40,7 +44,7 @@ here is an example `composer.json` file which must be located in the root of you
         {
             "name": "Dave Developer",
             "email": "dave@example.com",
-            "homepage": "http://ecample.com/",
+            "homepage": "http://example.com/",
             "role": "Developer"
         }
     ],
@@ -53,6 +57,7 @@ here is an example `composer.json` file which must be located in the root of you
 ```
 
 ## Plugins before version 1.0.0
+
 * Your Plugin need an own folder under the `plugins/` folder
 * The name of the folder is the name of your class, but first character has to be lowercase!
 * The class name of your plugin is the name your plugin folder, but first character has to be uppercase!
