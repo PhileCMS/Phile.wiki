@@ -1,3 +1,1 @@
-***
-http://philecms.com/
-***
+http://philecms.com/ - A flat file CMS with a swappable parser and template engine.
