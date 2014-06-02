@@ -51,13 +51,19 @@ You must set the [encryptionKey](https://github.com/PhileCMS/Phile/blob/master/c
 
 Make sure you have full privileges on the cache folders.
 
-Own the temp/cache folder
+Own the `content` folder
+
+```shell
+chmod 777 content
+```
+
+Own the `temp/cache` folder
 
 ```shell
 chmod 777 temp/cache
 ```
 
-Own the lib/cache folder
+Own the `lib/cache` folder
 
 ```shell
 chmod 777 lib/cache
