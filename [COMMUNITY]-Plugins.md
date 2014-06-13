@@ -22,6 +22,7 @@ We develop a lot of plugins for Phile and create a repository for each plugin, y
 * [Phile Render](https://github.com/PhileCMS/phileRender)
 * [Phile YouTube](https://github.com/PhileCMS/phileYoutube)
 * [Phile Twitter](https://github.com/PhileCMS/phileTwitter)
+* [Phile Folder Loop](https://github.com/PhileCMS/phileFolderLoop)
 
 #### Other Phile Plugins (maintained by community member)
 * [PhileTableOfContents](https://github.com/pschmitt/phileTableOfContents) -- Generate a table of contents
