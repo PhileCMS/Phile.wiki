@@ -11,3 +11,4 @@ Here's an active list of sites who are using Phile CMS. If you are using Phile C
 - [jacmgr phile blog](http://www.jhinline.com/philecms/three/) by jacmgr
 - [jacmgr personal blog](http://www.jhinline.com/urichip/index) by jacmgr
 - [utility media group](http://utility.bz) by [kvl](http://kvl.me)
+- [Hackety Flippy](http://hacketyflippy.be/) by [Stijn-Flipper](https://github.com/Stijn-Flipper)
