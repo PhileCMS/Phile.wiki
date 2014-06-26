@@ -35,4 +35,5 @@ We develop a lot of plugins for Phile and create a repository for each plugin, y
 * [PhileSubNavigation](https://github.com/Gibbs/phileSubNavigation) -- Returns an array of the websites structure to build nested navigations with Twig etc (for 1.0.0-RC1).
 * [PhileLastModified](https://github.com/Gibbs/phileLastModified) -- Returns the last modified date of the page/file (for 1.0.0-RC1).
 * [PhileDraft](https://github.com/herbdool/phileDraft) -- Allows publishing of Draft markdown posts to Phile (for 1.0.0-RC1+).
+* [PhileCustomizeLinks](https://github.com/Frodox/phileCustomizeLinks) -- Create custom links with special Markdown syntax
 * **feel free to add your own plugins**
