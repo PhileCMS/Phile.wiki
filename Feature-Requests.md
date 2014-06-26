@@ -8,7 +8,7 @@ please write down any kind of feature you are missing. any people can vote for a
  * may be, how Phile works (concept, usefull for plugin/core-developers)
  * other docs
 
-* better navigation concept: e.g. multi level navigations, navigation templates +1
+* better navigation concept: e.g. multi level navigations, navigation templates +2
 * not a *feature*, but perhaps replace the masterfile README.MD with something less Pico-comparative. Phile can stand on its own (with attribution, of course.)
  * maybe I don't understand you, but the README.md file is for github
 
