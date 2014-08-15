@@ -13,6 +13,7 @@
 ### How-To
 * [Installation](%5BHOW-TO%5D-Installation)
 * [How-To Blog](%5BHOW-TO%5D-How-To-Blog)
+* [Pagination](%5BHOW-TO%5D-Pagination)
 
 ### Community
 * [Sites using Phile](%5BCOMMUNITY%5D-Sites-using-Phile)
