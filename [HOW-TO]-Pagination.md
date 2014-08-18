@@ -1,29 +1,45 @@
-Phile doesn't provide a good general solution for previous/next pagination (yet). This wiki shows you several workarounds to provide a previous/next pagination on your Phile site. Feel free to add another solution if you have implemented one.
+## Since Phile 1.2
 
-## Twig's `loop.index`
-```html
-<ul class="pager">
-  {% for page in pages if current_page == page %}
-    {% if pages[loop.index0 - 1] is defined and pages[loop.index0 - 1].meta.date %}
-    <li><a href="{{ pages[loop.index0 - 1].url }}">&laquo;</a></li>
-    {% endif %}
-    {% if pages[loop.index0 + 1] is defined and pages[loop.index0 + 1].meta.date %}
-    <li><a href="{{ pages[loop.index0 + 1].url }}">&raquo;</a></li>
-    {% endif %}
-  {% endfor %}
-</ul>
+Let's assume you content folder looks like this:
+
+```
+content/
+|-- 404.md
+|-- blog
+|   |-- 1.md
+|   |-- 2.md
+|-- index.md
+|-- projects
+    |-- 1.md
+    `-- 2.md
 ```
 
-**Pro**
-- Button is disabled when there's no previous or next page (allows you to put the button in a 'disabled' state)
+and you want a navigation in the blog pages. First you should group all pages by subfolder and sort by date (a usual meta-tag for blog pages): in your config.php set
 
-**Con**
-- If you have posts in different directories and want to keep them separate (e.g. project posts vs blog posts), this paginator doesn't take that into account; you'll get the previous/next page, whatever directory the page was put into.
+```
+$config['pages_order'] 	= 'page.folder:asc meta.date.desc meta.title:desc';
+```
 
-**Credits:** [Schlaefer](https://github.com/Schlaefer)
+Then use in your twig template for the blog pages:
 
+```
+{% for page in pages %}
+    {% if current_page.title == page.title %}
+        {% if page.previousPage is defined and page.previousPage.folder == "blog" %}
+            <a href="{{ page.previousPage.url }}"> Previous </a>
+        {% endif %}
 
-## Directory hierarchy
+        {% if page.nextPage is defined and page.nextPage.folder == "blog" %}
+            <a href="{{ page.nextPage.url }}"> Next </a>
+        {% endif %}
+    {% endif %}
+{% endfor %}
+```
+
+## Directory hierarchy (pre Phile 1.2)
+
+Phile doesn't provide a good general solution for previous/next pagination (yet). This wiki shows you several workarounds to provide a previous/next pagination on your Phile site. Feel free to add another solution if you have implemented one.
+
 This paginator relies on the directory hierarchy. For example, if your Phile site has the following hierarchy:
 
 ```
