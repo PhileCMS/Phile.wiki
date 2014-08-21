@@ -6,10 +6,9 @@ coming soon...
 
 1. Fork Phile on github
 2. Make your changes
-3. Edit the Changelog.md and describe your changes
-4. Create a pull request on github into Phile/master
-5. travis CI will build your pull request automaticly, if all tests passed goto to next step
-6. Each pull request has to be reviewed by two other people. if the pull request is reviewed by at least two people (give +1 in the comments), one of the maintainer will accept the request and merge it into the core.
+3. Create a pull request on github into Phile/master
+4. travis CI will build your pull request automaticly, if all tests passed goto to next step
+5. Each pull request has to be reviewed by two other people. if the pull request is reviewed by at least two people (give +1 in the comments), one of the maintainer will accept the request and merge it into the core.
 
 Each pull request has to be reviewed by two other people. if the pull request is reviewed by at least two people (give +1 in the comments), one of the maintainer will accept the request and merge it into the core.
 The maintainers also has a veto, in cases where the code structure is not ok or an other pull request will add the same feature.
