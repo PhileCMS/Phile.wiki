@@ -2,12 +2,19 @@
 
 coming soon...
 
-### Patch / Pull Request Guidelines
+### Patch / Pull Request Workflow
+
+1. Fork Phile on github
+2. Make your changes
+3. Edit the Changelog.md and describe your changes
+4. Create a pull request on github into Phile/master
+5. travis CI will build your pull request automaticly, if all tests passed goto to next step
+6. Each pull request has to be reviewed by two other people. if the pull request is reviewed by at least two people (give +1 in the comments), one of the maintainer will accept the request and merge it into the core.
 
 Each pull request has to be reviewed by two other people. if the pull request is reviewed by at least two people (give +1 in the comments), one of the maintainer will accept the request and merge it into the core.
 The maintainers also has a veto, in cases where the code structure is not ok or an other pull request will add the same feature.
 
-To avoid inconsistencies, looking to the [wiki](https://github.com/PhileCMS/Phile/wiki/Feature-Requests) if someone else is already working on a feature, before you start by your self. lets talk to each other, to improve PhileCMS.
+To avoid inconsistencies, ask and discuss your idea on [gitter.im](https://gitter.im/PhileCMS/Phile), before you start by your self. lets talk to each other, to improve PhileCMS.
 
 For each pull request please use one of the following prefix:
 
