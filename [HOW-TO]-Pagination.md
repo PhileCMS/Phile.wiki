@@ -17,7 +17,7 @@ content/
 and you want a navigation in the blog pages. First you should group all pages by subfolder and sort by date (a usual meta-tag for blog pages): in your config.php set
 
 ```
-$config['pages_order'] 	= 'page.folder:asc meta.date.desc meta.title:desc';
+$config['pages_order'] 	= 'page.folder:asc meta.date.asc meta.title:desc';
 ```
 
 Then use in your twig template for the blog pages:
