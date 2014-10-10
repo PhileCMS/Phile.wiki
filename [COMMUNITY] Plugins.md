@@ -38,5 +38,5 @@ We develop a lot of plugins for Phile and create a repository for each plugin, y
 * [PhileCustomizeLinks](https://github.com/Frodox/phileCustomizeLinks) -- Create custom links with special Markdown syntax
 * [PhileMarkdownEditor](https://github.com/Schlaefer/phileMarkdownEditor) -- Online Markdown editor for Phile
 * [Phile MathJax](https://github.com/Stijn-Flipper/phileMathJax) -- Beautiful mathematics with MathJax
-* [PhileDisqus](https://github.com/Sithdown/phileDisqus) -- Embeds Disqus comments to Phile
+* [PhileDisqus](https://github.com/pschmitt/phileDisqus) -- Embeds Disqus on your Phile website
 * **feel free to add your own plugins**
