@@ -1,14 +1,15 @@
 please write down any kind of feature you are missing. any people can vote for a feature, simply add a +1 or increase counter for the feature. If you will start working on an feature, please move the feature into the "features in progress" section and link your github profile, to make it possible to contact you.
 
 ## Ideas for features
-* more documentation :) +3  
+* search posts functions built in
+* more documentation :) +4  
  But actually, `documentation` is very "general" concept. I propose to clarify it:
  * doc about cache system (how it works(idea), how long cache lives, which kinds are available)
  * doc about available Utills/snippets, like `\Phile\Utills` and so on
  * may be, how Phile works (concept, usefull for plugin/core-developers)
  * other docs
 
-* better navigation concept: e.g. multi level navigations, navigation templates +2
+* better navigation concept: e.g. multi level navigations, navigation templates +3
 * not a *feature*, but perhaps replace the masterfile README.MD with something less Pico-comparative. Phile can stand on its own (with attribution, of course.)
  * maybe I don't understand you, but the README.md file is for github
 
