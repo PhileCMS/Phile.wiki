@@ -30,7 +30,7 @@ We develop a lot of plugins for Phile and create a repository for each plugin, y
 * [PhilePiwik](https://github.com/pschmitt/philePiwik) -- Configurable Piwik plugin (js + img tracking)
 * [PhileTags](https://github.com/pschmitt/phileTags) -- Add Hashtags to your content
 * [PhileUsers](https://github.com/pschmitt/phileUsers) -- Users and rights management
-* [Phile Custom Post Preview](https://github.com/Jecomire/phileCustomPostPreview) -- Allow to customize length of the post-preview text (mainly useful for blog)
+* [Phile Custom Post Preview](https://github.com/Frodox/phileCustomPostPreview) -- Allow to customize length of the post-preview text (mainly useful for blog)
 * [Phile Page Family](https://github.com/quasipickle/PhileFamilyPlugin) -- Access to list of sibling and ancestor pages
 * [PhileSubNavigation](https://github.com/Gibbs/phileSubNavigation) -- Returns an array of the websites structure to build nested navigations with Twig etc (for 1.0.0-RC1).
 * [PhileLastModified](https://github.com/Gibbs/phileLastModified) -- Returns the last modified date of the page/file (for 1.0.0-RC1).
