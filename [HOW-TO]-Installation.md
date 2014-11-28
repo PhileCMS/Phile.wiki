@@ -69,16 +69,16 @@ Own the `lib/cache` folder
 chmod 777 lib/cache
 ```
 
-The temp/cache is needed for the [philePhpFastCache](https://github.com/PhileCMS/Phile/tree/master/plugins/philePhpFastCache). The lib/cache is needed for [phileTemplateTwig](https://github.com/PhileCMS/Phile/tree/master/plugins/phileTemplateTwig).
+The temp/cache is needed for the [philePhpFastCache](https://github.com/PhileCMS/Phile/tree/master/plugins/phile/phpFastCache). The lib/cache is needed for [phileTemplateTwig](https://github.com/PhileCMS/Phile/tree/master/plugins/phile/templateTwig).
 
 #### Development
 
-You can turn [debug to true](https://github.com/PhileCMS/Phile/blob/master/plugins/phileTemplateTwig/config.php#L6) when building a theme. It exposes the [dump()](http://twig.sensiolabs.org/doc/functions/dump.html) function in Twig.
+You can turn [debug to true](https://github.com/PhileCMS/Phile/blob/master/plugins/phile/templateTwig/config.php#L6) when building a theme. It exposes the [dump()](http://twig.sensiolabs.org/doc/functions/dump.html) function in Twig.
 
 #### Production
 
 Keep the [philePhpFastCache plugin](https://github.com/PhileCMS/Phile/blob/master/default_config.php#L24) enabled. This caches page requests, which will decrease server load immensely.
 
-Make sure you turn the [Twig cache](https://github.com/PhileCMS/Phile/blob/master/plugins/phileTemplateTwig/config.php#L4) on during production. This will greatly increase the speed of your site.
+Make sure you turn the [Twig cache](https://github.com/PhileCMS/Phile/blob/master/plugins/phile/templateTwig/config.php#L4) on during production. This will greatly increase the speed of your site.
 
 Lastly, be sure to run `composer dump-autoload --optimize` so that composer can serve the optimized version of the autoloader. There is speculation that this could increase the performance of your site by ~20%.
