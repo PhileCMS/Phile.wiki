@@ -1,3 +1,5 @@
+This wiki describes several ways to get the next/previous page. However, if you are looking for a way to only display a specific set of posts or want to display X posts per page, then you can check out the [Phile Paginator](https://github.com/Stijn-Flipper/philePaginator) plugin.
+
 ## Since Phile 1.2
 
 Let's assume you content folder looks like this:
