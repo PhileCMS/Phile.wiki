@@ -2,31 +2,15 @@
 
 To run Phile requires PHP 5.3.0+. If you're running Apache, *mod\_rewrite* must be enabled.
 
-#### Installation - Method One: the easy way
+#### Installation
 
-* Extract the latest version of Phile
-* Upload all the files to your server (via FTP or some other deployment)
+Install [composer](https://getcomposer.org/doc/00-intro.md#system-requirements).
 
-You can override the default Phile settings (and add your own custom settings) by editing config.php in the root Phile directory. The `config.php` file lists all of the settings and their defaults. To override a setting simply uncomment it in `config.php` and set your custom value.
+Download or clone the PhileCMS base distribution and then run `composer install` in the root directory (the root has the `composer.json` file).
 
-Make sure you have an [.htaccess](https://github.com/PhileCMS/Phile/blob/master/.htaccess) file in the root of your phile installation.
+##### Virtual Host Setup
 
-#### Installation - Method Two: the nerd way
-
-Install composer
-
-```shell
-curl -s https://getcomposer.org/installer | php
-```
-
-Go to your htdocs directory and download the PhileCMS base distribution with all the dependencies:
-
-```shell
-cd /your/htdocs/
-php /path/to/composer.phar create-project phile-cms/phile
-```
-
-Set up a virtual host inside your apache.conf, and then restart apache:
+Set up a virtual host inside your `apache.conf`, and then restart apache:
 
 ```apache
 NameVirtualHost *:80 # if needed
