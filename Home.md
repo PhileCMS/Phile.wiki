@@ -1,3 +1,5 @@
+Follow the [installation instructions](https://github.com/PhileCMS/Phile/wiki/%5BHOW-TO%5D-Installation) to get started with PhileCMS.
+
 Under [pages](https://github.com/PhileCMS/Phile/wiki/_pages) you find a lot of information about PhileCMS.
 
 We have categorized the pages and prefixed with some keywords, to make it easy to find the right page:
