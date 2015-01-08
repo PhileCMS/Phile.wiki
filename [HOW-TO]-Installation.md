@@ -4,9 +4,17 @@ To run Phile requires PHP 5.3.0+. If you're running Apache, *mod\_rewrite* must 
 
 #### Installation
 
-Install [composer](https://getcomposer.org/doc/00-intro.md#system-requirements).
+Install [PHP 5](http://php.net/manual/en/install.php) and then [composer](https://getcomposer.org/doc/00-intro.md#system-requirements):
 
-[Download](https://github.com/PhileCMS/Phile/archive/master.zip) or clone (`git clone https://github.com/PhileCMS/Phile`) the PhileCMS base distribution and then run `composer install --no-dev ` in the root directory (the root has the `composer.json` file).
+    php -r "readfile('https://getcomposer.org/installer');" | php
+    mv composer.phar ~/bin/composer
+
+[Download](https://github.com/PhileCMS/Phile/archive/master.zip) and unzip, or clone (`git clone https://github.com/PhileCMS/Phile phile`) the PhileCMS base distribution in your favorite web folder, for instance `/your/htdocs/phile`.
+
+Install the required libraires by running in the root directory (the root has the `composer.json` file):
+
+    cd /your/htdocs/phile
+    composer install --no-dev
 
 Make sure you have the proper [folder permissions](https://github.com/PhileCMS/Phile/wiki/%5BHOW-TO%5D-Installation#permissions).
 
@@ -18,7 +26,7 @@ Set up a virtual host inside your `apache.conf`, and then restart apache:
 NameVirtualHost *:80 # if needed
 
 <VirtualHost *:80>
-    DocumentRoot "/your/htdocs/"
+    DocumentRoot "/your/htdocs/phile"
     ServerName phile.demo
 </VirtualHost>
 ```
@@ -26,7 +34,8 @@ NameVirtualHost *:80 # if needed
 Add an entry to `/etc/hosts`:
 
 ```shell
-127.0.0.1 phile.demo
+# phile CMS on local server
+127.0.0.1   phile.demo
 ```
 
 #### EncryptionKey
@@ -35,9 +44,7 @@ You must set the [encryptionKey](https://github.com/PhileCMS/Phile/blob/master/c
 
 #### Permissions
 
-Make sure you have full privileges on the cache folders.
-
-Own the website content folder, html caching and template caching folders:
+Make sure you have full access privileges on the content, html caching and template caching folders:
 
 ```shell
 mkdir -p temp/cache
@@ -49,6 +56,10 @@ The temp/cache is needed for the [philePhpFastCache](https://github.com/PhileCMS
 #### Development
 
 You can turn [debug to true](https://github.com/PhileCMS/Phile/blob/master/plugins/phile/templateTwig/config.php#L6) when building a theme. It exposes the [dump()](http://twig.sensiolabs.org/doc/functions/dump.html) function in Twig.
+
+If you want to contribute to the development of Phile, you can install the additional librairies required for documentation with composer, from the root directory of your phile instance:
+
+    composer install
 
 #### Production
 
