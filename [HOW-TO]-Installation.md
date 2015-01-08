@@ -6,7 +6,7 @@ To run Phile requires PHP 5.3.0+. If you're running Apache, *mod\_rewrite* must 
 
 Install [composer](https://getcomposer.org/doc/00-intro.md#system-requirements).
 
-[Download](https://github.com/PhileCMS/Phile/archive/master.zip) or clone (`git clone https://github.com/PhileCMS/Phile`) the PhileCMS base distribution and then run `composer install` in the root directory (the root has the `composer.json` file).
+[Download](https://github.com/PhileCMS/Phile/archive/master.zip) or clone (`git clone https://github.com/PhileCMS/Phile`) the PhileCMS base distribution and then run `composer install --no-dev ` in the root directory (the root has the `composer.json` file).
 
 Make sure you have the proper [folder permissions](https://github.com/PhileCMS/Phile/wiki/%5BHOW-TO%5D-Installation#permissions).
 
