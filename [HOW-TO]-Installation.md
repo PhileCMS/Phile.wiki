@@ -37,22 +37,11 @@ You must set the [encryptionKey](https://github.com/PhileCMS/Phile/blob/master/c
 
 Make sure you have full privileges on the cache folders.
 
-Own the `content` folder
+Own the website content folder, html caching and template caching folders:
 
 ```shell
-chmod 777 content
-```
-
-Own the `temp/cache` folder
-
-```shell
-chmod 777 temp/cache
-```
-
-Own the `lib/cache` folder
-
-```shell
-chmod 777 lib/cache
+mkdir -p temp/cache
+chmod 777 content temp/cache lib/cache
 ```
 
 The temp/cache is needed for the [philePhpFastCache](https://github.com/PhileCMS/Phile/tree/master/plugins/phile/phpFastCache). The lib/cache is needed for [phileTemplateTwig](https://github.com/PhileCMS/Phile/tree/master/plugins/phile/templateTwig).
