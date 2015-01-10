@@ -1,19 +1,18 @@
 ### Coding Guidelines
 
-coming soon...
+Coming soon...
 
 ### Patch / Pull Request Workflow
 
 1. Fork Phile on github
 2. Make your changes
 3. Create a pull request on github into Phile/master
-4. travis CI will build your pull request automaticly, if all tests passed goto to next step
-5. Each pull request has to be reviewed by two other people. if the pull request is reviewed by at least two people (give +1 in the comments), one of the maintainer will accept the request and merge it into the core.
+4. `Travis CI` will build your pull request automaticly, if all tests passed go to next step
+5. Each pull request has to be reviewed by **two other people**. If the pull request is reviewed by at least two people (give +1 in the comments), one of the maintainer will accept the request and merge it into the core.
 
-Each pull request has to be reviewed by two other people. if the pull request is reviewed by at least two people (give +1 in the comments), one of the maintainer will accept the request and merge it into the core.
-The maintainers also has a veto, in cases where the code structure is not ok or an other pull request will add the same feature.
+The maintainers also has a veto, in cases where the code structure is not Ok or an other pull request will add the same feature.
 
-To avoid inconsistencies, ask and discuss your idea on [gitter.im](https://gitter.im/PhileCMS/Phile), before you start by your self. lets talk to each other, to improve PhileCMS.
+To avoid inconsistencies, ask and discuss your idea on [gitter.im](https://gitter.im/PhileCMS/Phile), before you start by your self. Lets talk to each other, to improve PhileCMS.
 
 For each pull request please use one of the following prefix:
 
@@ -28,7 +27,7 @@ If you fix any bug, please use this prefix in the title of the pull request.
 If you fix a already documented bug, pleaser refer to the issue in the issuetracker.
 
 #### GIT Commit Message Template
-please use the following GIT commit message template, for any pullrequest.
+Please use the following GIT commit message template, for any pull request.
 
 You can use a custom template for getting the commit message faster done.
 
@@ -36,7 +35,7 @@ All you need is the template below and the command
 
     git config --global commit.template .gitmessage.txt
 
-we have added the .gitmessage.txt file to the root of the project.
+We have added the `.gitmessage.txt` file to the root of the project.
 
     [BUGFIX|FEATURE|TASK] Short summary of changes introduced by this patch
     
