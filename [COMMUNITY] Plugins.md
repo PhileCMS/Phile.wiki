@@ -26,6 +26,7 @@ We develop a lot of plugins for Phile and create a repository for each plugin, y
 
 #### Other Phile Plugins (maintained by community member)
 * [Snippets](https://github.com/infostreams/snippets) -- Extends Markdown syntax so you can easily add links, images, videos or other content to your page 
+* [PagelistSnippet](https://github.com/infostreams/pagelist-snippet) -- A PhileCMS plugin that allows you to list or search pages on your site.
 * [PhileTableOfContents](https://github.com/pschmitt/phileTableOfContents) -- Generate a table of contents
 * [PhileAnalytics](https://github.com/pschmitt/phileAnalytics) -- Google Analytics code
 * [PhilePiwik](https://github.com/pschmitt/philePiwik) -- Configurable Piwik plugin (js + img tracking)
