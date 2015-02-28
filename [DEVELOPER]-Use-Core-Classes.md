@@ -19,5 +19,5 @@ $response->setBody('Hello World')->send();
 Session::set('isLoggedIn', true);
 
 // read a session variable
-$loggedIn = Session::get('lastVisitedPage');
+$lastVisitedPage = Session::get('lastVisitedPage');
 ```
