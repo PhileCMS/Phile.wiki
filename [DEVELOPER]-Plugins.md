@@ -19,7 +19,7 @@ namespace Phile\Plugin\Mycompany\MyCoolPlugin;
 class Plugin extends \Phile\Plugin\AbstractPlugin implements \Phile\Gateway\EventObserverInterface {}
 ```
 
-For an example of all these conventions, take a look at the [example plugin](https://github.com/PhileCMS/Phile/tree/release/1.0.0/plugins/phile/demoPlugin)
+For an example of all these conventions, take a look at the [example plugin](https://github.com/PhileCMS/Phile/tree/master/plugins/phile/demoPlugin)
 
 ### composer.json
 
