@@ -7,6 +7,7 @@
 * [Service-Locator](%5BDEVELOPER%5D-Service-Locator)
 * [Event-System](%5BDEVELOPER%5D-Event-System)
 * [Data Storage Engine](%5BDEVELOPER%5D-Data-Storage-Engine)
+* [Use Core Classes](%5BDEVELOPER%5D-Use-Core-Classes)
 * [Plugins](%5BDEVELOPER%5D-Plugins)
 
 ### How-To
