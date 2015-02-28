@@ -1,6 +1,5 @@
 ## Navigation
 * [Home](https://github.com/PhileCMS/Phile/wiki)
-* [Feature-Requests](Feature-Requests)
 
 ### Developer
 * [Introduction](%5BDEVELOPER%5D-Introduction)
