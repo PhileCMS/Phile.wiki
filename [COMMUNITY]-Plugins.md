@@ -42,4 +42,5 @@ We develop a lot of plugins for Phile and create a repository for each plugin, y
 * [Phile MathJax](https://github.com/Stijn-Flipper/phileMathJax) -- Beautiful mathematics with MathJax
 * [PhileDisqus](https://github.com/pschmitt/phileDisqus) -- Embeds Disqus on your Phile website
 * [Phile Paginator](https://github.com/Stijn-Flipper/philePaginator) -- *Awesome* pagination plugin (list several posts per page and/or select a specific set of posts to be displayed)
+* [PhileTotalCache](https://github.com/Schlaefer/phileTotalCache) -- Cache complete page output.
 * **feel free to add your own plugins**
