@@ -18,10 +18,12 @@ composer create-project --no-dev phile-cms/phile
 
 #### Download for Developers
 
-[Download](https://github.com/PhileCMS/Phile/archive/master.zip) and unzip, or clone (`git clone https://github.com/PhileCMS/Phile phile`) the repository. Install the required libraries by running in the root directory (the root has the `composer.json` file):
+Clone the repository and install the required libraries by running in the root directory (the root has the `composer.json` file):
 
 ```
-composer install
+git clone https://github.com/PhileCMS/Phile phile;
+cd phile;
+composer install;
 ```
 
 ### Put the Files on the Web-Server ###
