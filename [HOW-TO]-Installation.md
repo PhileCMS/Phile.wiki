@@ -32,6 +32,14 @@ Upload the Phile folder to your web-server. If you open the URL of that folder i
 
 If you upload the folder content separately don't miss the `.htaccess` file. It's placed the root-directory and might be invisible on systems like Linux or Mac OS X.
 
+Phile can also run locally using PHP's build in web-server. In the Phile root directory:
+
+```shell
+php -S localhost:8080
+```
+
+to start Phile at <http://localhost:8080/>.
+
 ### Post Installation
 
 #### EncryptionKey
