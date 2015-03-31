@@ -17,3 +17,5 @@ Here's an active list of sites who are using Phile CMS. If you are using Phile C
 - [sithdown.es](http://sithdown.es) by Sithdown S.
 - [jacmoe.dk](http://jacmoe.dk) by Jacob Moen
 - [www.ogitor.org](http://www.ogitor.org) by Ogitor Team - home page of Ogitor SceneBuilder
+- [Saito Project Homepage](http://saito.siezi.com/)
+- [Schlaefer's Blog](http://siezi.com/)
