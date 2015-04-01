@@ -29,6 +29,7 @@ If you create a plugin and like to share it with us and the community, feel free
 * [Phile MathJax](https://github.com/Stijn-Flipper/phileMathJax) -- Beautiful mathematics with MathJax
 * [Phile Inline Image](https://github.com/PhileCMS/phileInlineImage)
 * [Serve Content Files](https://github.com/Schlaefer/phileServeContentFiles) -- Helps to serve files from the content/ directory.
+* [Syntax Highlight](https://github.com/Schlaefer/phileSyntaxHighlight) -- based on GeSHi
 
 
 #### Markup Parser ####
@@ -78,4 +79,3 @@ If you create a plugin and like to share it with us and the community, feel free
 * [Phile Twig Shuffle](https://github.com/PhileCMS/phileTwigShuffle)
 * [Phile Render](https://github.com/PhileCMS/phileRender)
 * [Phile Folder Loop](https://github.com/PhileCMS/phileFolderLoop)
-
