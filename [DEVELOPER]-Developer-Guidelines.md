@@ -1,6 +1,8 @@
-### Coding Guidelines
+### Talk to People
 
-Coming soon...
+Always check for existing issues or pull-requests first. Comment or vote for them.
+
+To avoid inconsistencies, ask and discuss your idea on [gitter.im](https://gitter.im/PhileCMS/Phile), before you start by your self. Lets talk to each other, to improve PhileCMS.
 
 ### Patch / Pull Request Workflow
 
@@ -12,8 +14,6 @@ Coming soon...
 6. Each pull request has to be reviewed by **two other people**. If the pull request is reviewed by at least two people (give +1 in the comments), one of the maintainer will accept the request and merge it into the core.
 
 The maintainers also has a veto, in cases where the code structure is not Ok or an other pull request will add the same feature.
-
-To avoid inconsistencies, ask and discuss your idea on [gitter.im](https://gitter.im/PhileCMS/Phile), before you start by your self. Lets talk to each other, to improve PhileCMS.
 
 For each pull request please use one of the following prefix:
 
