@@ -24,3 +24,4 @@
 ### Core-Development
 * [Introduction](%5BDEVELOPER%5D-Introduction)
 * [Developer-Guidelines](%5BDEVELOPER%5D-Developer-Guidelines)
+* [Release Guide](%5BDEVELOPER%5D-Release-Guide)
