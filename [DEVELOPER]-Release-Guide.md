@@ -20,9 +20,9 @@
 
 Without the version string composer will not pickup Phile's version number. It assumes "1.0.0" and will throw an error if you want to install Phile-plugins requiring "Phile >1.0.0".
 
-- run `composer update`
+- run `composer update --lock`
 
-Running `update` avoids "composer.lock outdated" message.
+Just generate new hash in the .lock file (avoid "composer.lock outdated" message) without updating packages.
 
 
 ### Process Deprecated ###
