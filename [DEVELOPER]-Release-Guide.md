@@ -26,8 +26,8 @@ Just generate new hash in the .lock file without updating packages. Avoids "comp
 
 ### Process Deprecated ###
 
-- remove facilities marked `@deprecated` if their time has come
-- check "since &lt;version-string&gt;" is set on newly introduced `@deprecated`
+- check old `@deprecated` whether they due for removal: open a todo-issue for the next release (or remove if trivial)
+- check new `@deprecated` that proper "since &lt;version-string&gt;" is set
 - update release-note with those changes
 
 ### Check that everything is still O.K. ###
