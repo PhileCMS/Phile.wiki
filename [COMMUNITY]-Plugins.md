@@ -28,9 +28,9 @@ If you create a plugin and like to share it with us and the community, feel free
 * [Phile Content Variables](https://github.com/PhileCMS/phileContentVariables)
 * [Phile MathJax](https://github.com/Stijn-Flipper/phileMathJax) -- Beautiful mathematics with MathJax
 * [Phile Inline Image](https://github.com/PhileCMS/phileInlineImage)
-* [Serve Content Files](https://github.com/Schlaefer/phileServeContentFiles) -- Helps to serve files from the content/ directory.
+* [Serve Content Files](https://github.com/Schlaefer/phileServeContentFiles) -- Helps to serve files from the `content/` directory.
 * [Syntax Highlight](https://github.com/Schlaefer/phileSyntaxHighlight) -- based on GeSHi
-
+* [Phile Render](https://github.com/PhileCMS/phileRender) -- render (include) a content page in another page
 
 #### Markup Parser ####
 
@@ -77,6 +77,5 @@ If you create a plugin and like to share it with us and the community, feel free
 * [Twig-Filters-Plugin](https://github.com/PhileCMS/Twig-Filters-Plugin)
 * [Phile RSS Feed](https://github.com/PhileCMS/phileRSSFeed)
 * [Phile Twig Shuffle](https://github.com/PhileCMS/phileTwigShuffle)
-* [Phile Render](https://github.com/PhileCMS/phileRender)
 * [Phile Folder Loop](https://github.com/PhileCMS/phileFolderLoop)
 * [Phile Simple Contact Form](https://github.com/Schlaefer/phileContactForm)
