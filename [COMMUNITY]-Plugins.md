@@ -4,7 +4,9 @@ If you create a plugin and like to share it with us and the community, feel free
 #### Admin & Backend ####
 
 * [PhileUsers](https://github.com/pschmitt/phileUsers) -- Users and rights management
-* [PhileMarkdownEditor](https://github.com/Schlaefer/phileMarkdownEditor) -- Online Markdown editor for Phile
+* [Phile Admin](https://github.com/Schlaefer/phileAdmin) -- Phile Admin Backend Framework
+    * [Phile Admin Markdown Editor](https://github.com/Schlaefer/phileAdminMarkdownEditor) -- Edit markdown pages
+    * [Phile Admin Cache](https://github.com/Schlaefer/phileAdminCache) -- Clear cache button
 
 #### Caching ####
 
