@@ -81,3 +81,4 @@ If you create a plugin and like to share it with us and the community, feel free
 * [Phile Twig Shuffle](https://github.com/PhileCMS/phileTwigShuffle)
 * [Phile Folder Loop](https://github.com/PhileCMS/phileFolderLoop)
 * [Phile Simple Contact Form](https://github.com/Schlaefer/phileContactForm)
+* [Phile Page Compressor](https://github.com/softr/philePageCompressor) -- Compress HTML output to speedup page loading
