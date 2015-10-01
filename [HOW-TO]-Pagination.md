@@ -9,7 +9,7 @@ content/
 |-- 404.md
 |-- blog
 |   |-- 1.md
-|   |-- 2.md
+|   `-- 2.md
 |-- index.md
 |-- projects
     |-- 1.md
