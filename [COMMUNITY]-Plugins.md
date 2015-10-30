@@ -63,9 +63,9 @@ If you create a plugin and like to share it with us and the community, feel free
 #### Template Engines ####
 
 * Phile-Template-Twig (default template engine, part of the core)
+* [Template-Mthaml](https://bitbucket.org/jacmoe/templatemthaml) - write templates in HAML and let Twig render them
 * [Phile-Template-Smarty](https://github.com/PhileCMS/phileTemplateSmarty)
 * [Phile-Template-Lex](https://github.com/PhileCMS/phileTemplateLex)
-* [Template-Mthaml](https://bitbucket.org/jacmoe/templatemthaml)
 
 #### SEO ####
 
