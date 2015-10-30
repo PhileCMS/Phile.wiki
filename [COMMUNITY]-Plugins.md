@@ -65,7 +65,7 @@ If you create a plugin and like to share it with us and the community, feel free
 * Phile-Template-Twig (default template engine, part of the core)
 * [Phile-Template-Smarty](https://github.com/PhileCMS/phileTemplateSmarty)
 * [Phile-Template-Lex](https://github.com/PhileCMS/phileTemplateLex)
-
+* [Template-Mthaml](https://bitbucket.org/jacmoe/templatemthaml)
 
 #### SEO ####
 
