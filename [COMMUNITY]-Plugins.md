@@ -42,7 +42,7 @@ If you create a plugin and like to share it with us and the community, feel free
 * [Phile Parsedown Parser](https://github.com/PhileCMS/phileParserParsedown)
 * [Phile Markdown Extra Extended](https://github.com/PhileCMS/phileMarkdownExtraExtended)
 
-### CSS PRE-PROCESSORS
+### CSS Pre-Processors
 * [Phile Less](https://github.com/sturple/phileLess) -- enabled CSS Less support. 
 
 #### Meta Information ####
