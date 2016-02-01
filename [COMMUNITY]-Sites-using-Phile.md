@@ -16,3 +16,4 @@ Here's an active list of sites who are using Phile CMS. If you are using Phile C
 - [Jacmoes Cyber Soapbox](http://jacmoe.dk) by Jacob Moen
 - [Saito Project Homepage](http://saito.siezi.com/)
 - [Schlaefer's Blog](http://siezi.com/)
+- [Philip Boardman](https://brd.mn)
