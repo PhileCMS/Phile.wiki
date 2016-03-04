@@ -34,7 +34,7 @@ You can use a custom template for getting the commit message faster done.
 
 All you need is the template below and the command
 
-    git config --global commit.template .gitmessage.txt
+    git config --local commit.template .gitmessage.txt
 
 We have added the `.gitmessage.txt` file to the root of the project.
 
