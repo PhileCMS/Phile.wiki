@@ -1,6 +1,7 @@
 ### Requirements
 
-Phile requires PHP 5.4.0+. If you're running Apache, *mod\_rewrite* must be enabled.
+* `PHP >=5.4.0`
+* If you're running Apache, `mod_rewrite` must be enabled
 
 ### Download the Files
 
