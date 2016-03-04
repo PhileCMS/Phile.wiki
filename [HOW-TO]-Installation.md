@@ -20,10 +20,10 @@ composer create-project --no-dev phile-cms/phile
 
 Clone the repository and install the required libraries by running in the root directory (the root has the `composer.json` file):
 
-```
-git clone https://github.com/PhileCMS/Phile phile;
-cd phile;
-composer install;
+```shell
+git clone https://github.com/PhileCMS/Phile phile
+cd phile
+composer install
 ```
 
 ### Put the Files on the Web-Server ###
@@ -44,7 +44,7 @@ to start Phile at <http://localhost:8080/>.
 
 #### EncryptionKey
 
-You must set the [encryptionKey](https://github.com/PhileCMS/Phile/blob/master/config.php#L8) value in the config to a non-empty string. There is a [generator.php](https://github.com/PhileCMS/Phile/blob/master/generator.php) file that, when run, will generate a random string for you.
+You must set the [encryptionKey](https://github.com/PhileCMS/Phile/blob/master/config.php#L13) value in the `config.php` to a non-empty string. There is a [generator.php](https://github.com/PhileCMS/Phile/blob/master/generator.php) file that, when run, will generate a random string for you.
 
 #### Permissions
 
@@ -54,11 +54,11 @@ Make sure you have full access privileges on the content, html caching and templ
 chmod 777 content lib/cache lib/datastorage
 ```
 
-The lib/cache is needed for the [philePhpFastCache](https://github.com/PhileCMS/Phile/tree/master/plugins/phile/phpFastCache) and [phileTemplateTwig](https://github.com/PhileCMS/Phile/tree/master/plugins/phile/templateTwig).
+The `lib/cache` is needed for the [philePhpFastCache](https://github.com/PhileCMS/Phile/tree/master/plugins/phile/phpFastCache) and [phileTemplateTwig](https://github.com/PhileCMS/Phile/tree/master/plugins/phile/templateTwig).
 
 ### Development
 
-You can turn [debug to true](https://github.com/PhileCMS/Phile/blob/master/plugins/phile/templateTwig/config.php#L6) when building a theme. It exposes the [dump()](http://twig.sensiolabs.org/doc/functions/dump.html) function in Twig.
+You can turn [debug to **true**](https://github.com/PhileCMS/Phile/blob/master/plugins/phile/templateTwig/config.php#L7) when building a theme. It exposes the [`dump()`](http://twig.sensiolabs.org/doc/functions/dump.html) function in Twig.
 
 If you want to contribute to the development of Phile, you can install the additional libraries required for documentation with composer, from the root directory of your phile instance:
 
@@ -66,9 +66,9 @@ If you want to contribute to the development of Phile, you can install the addit
 
 ### Production
 
-Keep the [philePhpFastCache plugin](https://github.com/PhileCMS/Phile/blob/master/default_config.php#L24) enabled. This caches page requests, which will decrease server load immensely.
+Keep the [philePhpFastCache plugin](https://github.com/PhileCMS/Phile/blob/master/default_config.php#L98) enabled. This caches page requests, which will decrease server load immensely.
 
-Make sure you turn the [Twig cache](https://github.com/PhileCMS/Phile/blob/master/plugins/phile/templateTwig/config.php#L4) on during production. This will greatly increase the speed of your site.
+Make sure you turn the [Twig cache](https://github.com/PhileCMS/Phile/blob/master/plugins/phile/templateTwig/config.php#L5) on during production. This will greatly increase the speed of your site.
 
 Lastly, be sure to run `composer dump-autoload --optimize` so that composer can serve the optimized version of the autoloader. There is speculation that this could increase the performance of your site by ~20%.
 
