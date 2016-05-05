@@ -87,3 +87,4 @@ If you create a plugin and like to share it with us and the community, feel free
 * [Phile Page Compressor](https://github.com/softr/philePageCompressor) -- Compress HTML output to speedup page loading
 * [Phile Logger](https://github.com/sturple/phileLogger) -- allows logging to be enabled during development and testing of other plugins. 
 * [Phile Collections](https://github.com/sturple/PhileCollections) -- adding collections (Page groups), and Twig Simple Filter Support
+* [Phile Filter By Key](https://github.com/PhileCMS/filterByKey) -- filter the pages array by a meta key
