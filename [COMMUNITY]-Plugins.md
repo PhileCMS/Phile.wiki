@@ -76,6 +76,12 @@ If you create a plugin and like to share it with us and the community, feel free
 * [PhilePiwik](https://github.com/pschmitt/philePiwik) -- Configurable Piwik plugin (js + img tracking)
 * [Phile XML Sitemap-Plugin](https://github.com/PhileCMS/phileXMLSitemap)
 
+
+#### Compression ####
+
+* [Minify With Minify](https://github.com/denizdogan/minify-with-minify) -- Compresses HTML output using [Minify](https://github.com/mrclay/minify)
+* [Phile Page Compressor](https://github.com/softr/philePageCompressor) -- Compress HTML output to speedup page loading
+
 #### Misc ####
 
 * [Phile Custom Post Preview](https://github.com/Frodox/phileCustomPostPreview) -- Allow to customize length of the post-preview text (mainly useful for blog)
@@ -84,7 +90,6 @@ If you create a plugin and like to share it with us and the community, feel free
 * [Phile Twig Shuffle](https://github.com/PhileCMS/phileTwigShuffle)
 * [Phile Folder Loop](https://github.com/PhileCMS/phileFolderLoop)
 * [Phile Simple Contact Form](https://github.com/Schlaefer/phileContactForm)
-* [Phile Page Compressor](https://github.com/softr/philePageCompressor) -- Compress HTML output to speedup page loading
 * [Phile Logger](https://github.com/sturple/phileLogger) -- allows logging to be enabled during development and testing of other plugins. 
 * [Phile Collections](https://github.com/sturple/PhileCollections) -- adding collections (Page groups), and Twig Simple Filter Support
 * [Phile Filter By Key](https://github.com/PhileCMS/filterByKey) -- filter the pages array by a meta key
