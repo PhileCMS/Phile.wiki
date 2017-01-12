@@ -16,3 +16,4 @@ Here's an active list of sites who are using Phile CMS. If you are using Phile C
 - [Saito Project Homepage](http://saito.siezi.com/)
 - [Schlaefer's Blog](http://siezi.com/)
 - [Philip Boardman](https://brd.mn)
+- [Alloc-Init](https://www.alloc-init.com) by Weston Hanners
