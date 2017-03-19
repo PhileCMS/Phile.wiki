@@ -56,7 +56,8 @@ If you create a plugin and like to share it with us and the community, feel free
 
 * [PhileSubNavigation](https://github.com/Gibbs/phileSubNavigation) -- Returns an array of the websites structure to build nested navigations with Twig etc (for 1.0.0-RC1).
 * [Phile Paginator](https://github.com/Stijn-Flipper/philePaginator) -- *Awesome* pagination plugin (list several posts per page and/or select a specific set of posts to be displayed)
-* [Phile Page Family](https://github.com/quasipickle/PhileFamilyPlugin) -- Access to list of sibling and ancestor pages
+* [Phile Page Family Two](https://github.com/annabel82/PhileFamilyTwo) -- Access to list of sibling and ancestor pages (latest version of Phile)
+* [Phile Page Family](https://github.com/quasipickle/PhileFamilyPlugin) -- Access to list of sibling and ancestor pages (for older versions of Phile)
 * [Paginate Folder Plugin for PhileCMS](https://github.com/Schlaefer/phileIndexPaginate)
 
 #### Searching ####
