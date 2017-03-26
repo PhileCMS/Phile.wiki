@@ -10,7 +10,7 @@ Here's an active list of sites who are using Phile CMS. If you are using Phile C
 - [metrofence.ca](http://metrofence.ca) by [WARPAINT Media](http://warpaintmedia.ca)
 - [Zen Notes](http://bitthinker.com/blog/) by Vit Ry
 - [jacmgr phile blog](http://www.jhinline.com/philecms/three/) by jacmgr (updated to Version 1.X.X)
-- [jacmgr personal blog](http://www.jhinline.com/urichip/index) by jacmgr
+- [jacmgr personal blog](http://www.jhinline.com/urichip/index) by jacmgr (MAR2017 - re-imagined in 1.7.1)
 - [Hackety Flippy](http://hacketyflippy.be/) by [Stijn-Flipper](https://github.com/Stijn-Flipper)
 - [sithdown.es](http://sithdown.es) by Sithdown S.
 - [Saito Project Homepage](http://saito.siezi.com/)
