@@ -7,26 +7,16 @@
 
 ### Create release branch ###
 
-- branch "&lt;version-string&gt;" release-branch from "develop"
+- branch `release/<version-string>` release-branch from "develop"
 
 ### Update version-strings ###
 
 - update version string in `Bootstrap.php`
 - update `changelog.md`
 
-### Update Composer ###
-
-- update version string in `composer.json`
-
-Without the version string composer will not pickup Phile's version number. It assumes "1.0.0" and will throw an error if you want to install Phile-plugins requiring "Phile >1.0.0".
-
-- run `composer update --lock`
-
-Just generate new hash in the .lock file without updating packages. Avoids "composer.lock outdated" message.
-
 ### Process Deprecated ###
 
-- check old `@deprecated` whether they due for removal: open a todo-issue for the next release (or remove if trivial)
+- check code for `@deprecated` and whether they are due for removal: open a todo-issue for the next release (or remove if trivial)
 - check new `@deprecated` that proper "since &lt;version-string&gt;" is set
 - update release-note with those changes
 
@@ -34,7 +24,7 @@ Just generate new hash in the .lock file without updating packages. Avoids "comp
 
 - run-test cases
 - check CI services are "green"
-- create release package and do test install
+- create release package (see below) and do a test install
 
 As you see fit:
 
@@ -46,19 +36,19 @@ As you see fit:
 
 ### Make Release ###
 
-- merge "release" into "master"
+- merge the "release" branch into "master"
 - last check that everything is still "green"
 - tag "master" with version-string and push to origin
 
 Pushing the tag to the public github repository marks the official release. The tag or code of that release must not be changed. Instead a new release must be published.
 
-### Prepare Release Package ###
+### Create Release Package ###
 
 - create release package
 
-Use the phing build system (`./phing`).
+Use the phing build system (`./phing`) to create the release package.
 
-- attach .zip to github release-page
+- attach release .zip to github release-page
 
 ### Publish Release Notes ###
 
