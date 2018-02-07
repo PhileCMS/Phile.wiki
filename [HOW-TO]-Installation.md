@@ -1,16 +1,16 @@
 Requirements
 ------------
 
-* PHP `>=5.4.0`
+* PHP `>=5.6.0`
 * If you're running Apache, `mod_rewrite` must be enabled
 
 
 Download the Files
 ------------------
 
-#### Download from http://philecms.com
+#### Download from https://philecms.github.io/
 
-Download and extract the the latest version from <http://philecms.com>.
+Download and extract the the latest version from <https://philecms.github.io/>.
 
 #### Download via composer
 
@@ -52,11 +52,11 @@ Post Installation
 
 #### EncryptionKey
 
-You must set the [encryptionKey](https://github.com/PhileCMS/Phile/blob/master/config.php#L13) value in the `config.php` to a non-empty string. There is a [generator.php](https://github.com/PhileCMS/Phile/blob/master/generator.php) file that, when run, will generate a random string for you.
+You must set the encryption key value in the `config.php` to a non-empty string. Follow the instruction on screen when you first visit your Phile installation. Make sure to backup this key (or even better your whole `config.php`) file.
 
 #### Permissions
 
-Make sure you have full access privileges on the content, html caching and template caching folders:
+If you run into problems make sure you have full access privileges on the content, html caching and template caching folders:
 
 ```shell
 chmod 777 content lib/cache lib/datastorage
