@@ -11,8 +11,19 @@
 
 ### Update version-strings ###
 
-- update version string in `Bootstrap.php`
+- update version string in `config/bootstrap.php`
 - update `changelog.md`
+
+### Update Composer ### 
+ 
+- update version string in `composer.json` 
+ 
+Without the version string composer will not pickup Phile's version number. It assumes "1.0.0" and will throw an error if you want to install Phile-plugins requiring "Phile >1.0.0".
+ 
+- run `composer update --lock` 
+ 
+Just generate new hash in the .lock file without updating packages. Avoids "composer.lock outdated" message. 
+
 
 ### Process Deprecated ###
 
