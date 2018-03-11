@@ -17,6 +17,10 @@ If you create a plugin and like to share it with us and the community, feel free
 
 * [PhileDraft](https://github.com/herbdool/phileDraft) -- Allows publishing of Draft markdown posts to Phile (for 1.0.0-RC1+).
 
+#### Development ####
+
+* [Phile Debug Bar](https://github.com/Schlaefer/phileDebugbar) - Adds PHP Debug Bar to Phile.
+
 #### Embed External Content ####
 
 * [PhileDisqus](https://github.com/pschmitt/phileDisqus) -- Embeds Disqus on your Phile website
