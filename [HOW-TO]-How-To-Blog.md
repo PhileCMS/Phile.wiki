@@ -1,4 +1,4 @@
-# Hot To Blog
+# How To Blog
 *Disclaimer*
 
 The following instructions are assuming you are using the default Phile installation (Twig Templates and the Markdown parser).
