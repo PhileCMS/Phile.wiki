@@ -77,10 +77,4 @@ Optional:
 
 ## Update Homepage ##
 
-- &lt;describe create html from wiki @todo&gt;
-- update docs in `pages/docs.html`
-- update version string in `pages/index.html`
-- `grunt build`
-- check that everything looks O.K.
-	- check download link points to new release .zip
-- push to origin to publish
+See instructions at https://github.com/PhileCMS/PhileCMS.github.io

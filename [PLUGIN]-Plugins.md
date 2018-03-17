@@ -1,12 +1,12 @@
-## Plugins since version 1.0.0 ##
+# Plugins
 
-### Primer ###
+## Primer
 
 The new plugin concept of Phile is a little bit different to pico, but also easy to understand. A lot of logic follows the concept **[convention over configuration](http://en.wikipedia.org/wiki/Convention_over_configuration)**, so please read the following list of conventions.
 
 For another example of all these conventions, take a look at the [example plugin](https://github.com/PhileCMS/Phile/tree/master/plugins/mycompany/demoPlugin).
 
-### Basic Folder Setup
+## Basic Folder Setup
 
 ```
 plugins/               // Phile's plugin-folder
@@ -25,7 +25,7 @@ plugins/               // Phile's plugin-folder
 	* [3] `Classes\Plugin.php` this file contains your `Plugin` class (see below)
 	* [4] `config.php` this file must return an array.
 
-### [3] Plugin Class
+## [3] Plugin Class
 
 Here's a barebone `Plugin.php`:
 
@@ -48,14 +48,3 @@ Every plugin lives in its own namespace `Phile\Plugin\<vendor>\<package>`:
 So in this case `Phile\Plugin\Mycompany\MyCoolPlugin`. Every additional class within this namespace and placed into `Classes/` is autoloaded.
 
 [Read on how to use events](https://github.com/PhileCMS/Phile/wiki/%5BDEVELOPER%5D-Event-System).
-
-## Plugins before version 1.0.0
-
-* Your Plugin need an own folder under the `plugins/` folder
-* The name of the folder is the name of your class, but first character has to be lowercase!
-* The class name of your plugin is the name your plugin folder, but first character has to be uppercase!
-* Within your plugin folder you need at least one file with the name `plugin.php`
-* Within your plugin folder you can add a file with the name `config.php`, this file must return an array.
-* Your plugin class must **extend** the `\Phile\Plugin\AbstractPlugin` class.
-
-For an example of all these conventions, take a look at the [example plugin](https://github.com/PhileCMS/Phile/tree/0.9.2/plugins/phileDemoPlugin)

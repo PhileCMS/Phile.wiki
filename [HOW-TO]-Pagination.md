@@ -1,6 +1,6 @@
-This wiki describes several ways to get the next/previous page. However, if you are looking for a way to only display a specific set of posts or want to display X posts per page, then you can check out the [Phile Paginator](https://github.com/Stijn-Flipper/philePaginator) plugin.
+# Pagination
 
-## Since Phile 1.2
+This wiki describes several ways to get the next/previous page. However, if you are looking for a way to only display a specific set of posts or want to display X posts per page, then you can check out the [Phile Paginator](https://github.com/Stijn-Flipper/philePaginator) plugin.
 
 Let's assume you content folder looks like this:
 
@@ -37,43 +37,3 @@ Then use in your twig template for the blog pages:
     {% endif %}
 {% endfor %}
 ```
-
-## Directory hierarchy (pre Phile 1.2)
-
-Phile doesn't provide a good general solution for previous/next pagination (yet). This wiki shows you several workarounds to provide a previous/next pagination on your Phile site. Feel free to add another solution if you have implemented one.
-
-This paginator relies on the directory hierarchy. For example, if your Phile site has the following hierarchy:
-
-```
-content/
-|-- 404.md
-|-- blog
-|   |-- 1.md
-|   |-- 2.md
-|   |-- 3.md
-|   |-- 4.md
-|   `-- 5.md
-|-- index.md
-|-- projects
-    |-- 1.md
-    `-- 2.md
-```
-
-Then you can just take a look at the url of the current page and replace the number (the ID) by its predecessor/successor:
-
-```html
-<ul class="pager">
-  <li><a href="{{ base_url }}/blog/{{ current_page.url | split('/') | last - 1}}">&laquo;</a></li>
-  <li><a href="{{ base_url }}/blog/">More posts</a></li>
-  <li><a href="{{ base_url }}/blog/{{ current_page.url | split('/') | last + 1}}">&raquo;</a></li>
-</ul>
-```
-
-**Pro**
-- Takes into account in which directory the posts are stored (e.g. project posts vs. blog posts).
-
-**Cons**
-- Directory hierarchy assumes the post with the highest ID is the latest post (they *are* most of the cases)
-- There's no possibility to check whether the URL is valid, so the `next` button of the latest post will redirect you to the 404 page, likewise for the `previous` button for the first post.
-
-**Credits:** [Stijn-Flipper](https://github.com/Stijn-Flipper/)

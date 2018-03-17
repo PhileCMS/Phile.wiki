@@ -1,10 +1,16 @@
-### Talk to People
+# Development Guidelines
+
+## Talk to People
 
 Always check for existing issues or pull-requests first. Comment or vote for them.
 
-To avoid inconsistencies, ask and discuss your idea on [gitter.im](https://gitter.im/PhileCMS/Phile), before you start by your self. Lets talk to each other, to improve PhileCMS.
+Please create an issue first and let us discuss this change, before you do any changes. Not all changes will be accepted by the maintainer of the project, you can save a lot of time if you talk to us, before start coding.
 
-### Patch / Pull Request Workflow
+
+[Gitter.im](https://gitter.im/PhileCMS/Phile) is also a good place to throw arround ideas in an informal way. Lets talk to each other, to improve PhileCMS.
+
+
+## Patch / Pull Request Workflow
 
 1. Fork Phile on github
 2. Make your changes
@@ -17,17 +23,17 @@ The maintainers also has a veto, in cases where the code structure is not Ok or 
 
 For each pull request please use one of the following prefix:
 
-#### [FEATURE]
+### [FEATURE]
 
 If you implement a new feature, please use this prefix in the title of the pull request.
 
-#### [BUGFIX]
+### [BUGFIX]
 
 If you fix any bug, please use this prefix in the title of the pull request.
 
 If you fix a already documented bug, pleaser refer to the issue in the issuetracker.
 
-#### GIT Commit Message Template
+### GIT Commit Message Template
 Please use the following GIT commit message template, for any pull request.
 
 You can use a custom template for getting the commit message faster done.

@@ -1,12 +1,13 @@
+# Hot To Blog
 *Disclaimer*
 
 The following instructions are assuming you are using the default Phile installation (Twig Templates and the Markdown parser).
 
-### Setup
+## Setup
 
 [Please see the blog demo theme](https://github.com/PhileCMS/Phile-Blog-Theme).
 
-### Organizing Content
+## Organizing Content
 
 **IMPORTANT**: Here is the typical way that content files work in Phile:
 
@@ -27,7 +28,7 @@ Here are some typical blogging style URL structures. You can re-create URL style
 | content/category/dogs/about-huskies.md | /category/dogs/about-huskies  |
 | content/tags/cats/about-long-hairs.md  | /tags/cats/about-long-hairs   |
 
-### Using Images
+## Using Images
 
 Images just need the path to where they exists. So this path:
 
@@ -41,7 +42,7 @@ Or if there was an image in the theme:
 
 `{{ theme_url }}/images/theme-logo.png`
 
-### Splitting Content
+## Splitting Content
 
 There are a couple ways to split content. The reasons you might want to do that is for things like sidebars, widgets, accordions, tabbed panes, column content, etc.
 
@@ -74,7 +75,7 @@ The `<hr>` tag is not the special thing here. The `split` filter in Twig is the 
 
 This can even be done across different partials or be conditial based on some meta tag.
 
-### JavaScript Constants
+## JavaScript Constants
 
 Here is a trick to get access to Phile variables in your javascript.
 
@@ -103,7 +104,7 @@ Here is a trick to get access to Phile variables in your javascript.
 
 Now you can access `window.Phile` and see some of the settings and constants.
 
-### Ajax Demo
+## Ajax Demo
 
 Here is a simple demo of using the above settings to make an ajax call (using jQuery) to some other content:
 

@@ -1,9 +1,16 @@
+# Service Locator
+
+## Introduction
+
 Within in the core Phile uses a lot of services, which accessible through the ServiceLocator class. This makes it possible to replace a service with a complete new logic. In the following section, we tell you, which service classes available and how to replace a service with your own.
 
 To register a service use:
 
 ```php
-\Phile\Core\ServiceLocator::registerService(<service name>, <class instance>);
+\Phile\Core\ServiceLocator::registerService(
+    <service name>,
+    <class instance>
+);
 ```
 
 Each service has to implement an interface defined in `Phile\ServiceLocator\<Service>Interface`.
@@ -36,10 +43,31 @@ ServiceLocator::registerService('Phile_Cache', new \Phile\Cache\MyCacheEngine())
 
 ## Service: Phile_Data_Persistence
 
-Yes, Phile works without any database, but if you need the possiblity to persist data, you can use the Phile_Data_Persistence service. with the core we provide you a simple file based data storage, you can implement your own or maybe found a plugin with another storage engine, replace it like this:
+Phile has a simple file based data storage engine. Use it to persist some data, without a database. Here are some short examples how to use it:
 
 ```php
-ServiceLocator::registerService('Phile_Data_Persistence', new \Phile\Persistence\MyPersistenceEngine());
+$storage = \Phile\Core\ServiceLocator::getService('Phile_Data_Persistence');
+
+// check first if a key exist before you call `delete` or `get`, else an exception can be thrown.
+$storage->has('MyDataRow_123');
+
+// set data to the storage
+$storage->set('MyDataRow_123', $data);
+
+// get data from the storage
+$storage->get('MyDataRow_123');
+
+// and delete data from the storage
+$storage->delete('MyDataRow_123');
+```
+
+You can implement your own or maybe found a plugin with another storage engine, replace it like this:
+
+```php
+ServiceLocator::registerService(
+    'Phile_Data_Persistence',
+    new \Phile\Persistence\MyPersistenceEngine()
+);
 ```
 
 ## Service: Phile_Parser_Meta

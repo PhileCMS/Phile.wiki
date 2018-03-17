@@ -1,18 +1,18 @@
-Requirements
-------------
+# Installation
+
+## Requirements
 
 * PHP `>=5.6.0`
 * If you're running Apache, `mod_rewrite` must be enabled
 
 
-Download the Files
-------------------
+## Download the Files
 
-#### Download from https://philecms.github.io/
+### Download from https://philecms.github.io/
 
 Download and extract the the latest version from <https://philecms.github.io/>.
 
-#### Download via composer
+### Download via composer
 
 Install [PHP](http://php.net/manual/en/install.php) and then [composer](https://getcomposer.org/doc/00-intro.md#system-requirements). Then create a new Phile project:
 
@@ -20,7 +20,7 @@ Install [PHP](http://php.net/manual/en/install.php) and then [composer](https://
 composer create-project --no-dev phile-cms/phile
 ```
 
-#### Download for Developers
+### Download for Developers
 
 Clone the repository and install the required libraries by running in the root directory (the root has the `composer.json` file):
 
@@ -31,8 +31,7 @@ composer install
 ```
 
 
-Put the Files on the Web-Server
--------------------------------
+## Put the Files on the Web-Server
 
 Upload the Phile folder to your web-server. If you open the URL of that folder in your web browser you should see Phile's setup page.
 
@@ -47,14 +46,13 @@ php -S localhost:8080
 to start Phile at <http://localhost:8080/>.
 
 
-Post Installation
------------------
+## Post Installation
 
-#### EncryptionKey
+### EncryptionKey
 
 You must set the encryption key value in the `config.php` to a non-empty string. Follow the instruction on screen when you first visit your Phile installation. Make sure to backup this key (or even better your whole `config.php`) file.
 
-#### Permissions
+### Permissions
 
 If you run into problems make sure you have full access privileges on the content, html caching and template caching folders:
 
@@ -65,8 +63,7 @@ chmod 777 content lib/cache lib/datastorage
 The `lib/cache` is needed for the [philePhpFastCache](https://github.com/PhileCMS/Phile/tree/master/plugins/phile/phpFastCache) and [phileTemplateTwig](https://github.com/PhileCMS/Phile/tree/master/plugins/phile/templateTwig).
 
 
-Development
------------
+## Development
 
 You can turn [debug to **true**](https://github.com/PhileCMS/Phile/blob/master/plugins/phile/templateTwig/config.php#L7) when building a theme. It exposes the [`dump()`](http://twig.sensiolabs.org/doc/functions/dump.html) function in Twig.
 
@@ -75,8 +72,7 @@ If you want to contribute to the development of Phile, you can install the addit
     composer install
 
 
-Production
-----------
+## Production
 
 Keep the [philePhpFastCache plugin](https://github.com/PhileCMS/Phile/blob/master/default_config.php#L98) enabled. This caches page requests, which will decrease server load immensely.
 
@@ -85,10 +81,13 @@ Make sure you turn the [Twig cache](https://github.com/PhileCMS/Phile/blob/maste
 Lastly, be sure to run `composer dump-autoload --optimize` so that composer can serve the optimized version of the autoloader. There is speculation that this could increase the performance of your site by ~20%.
 
 
-Additional Setup and Configuration
-----------------------------------
+## Additional Setup and Configuration
 
-#### Setup a Virtual Host in apache
+### Run Phile on…
+
+- [Install Phile on CentOS 7](https://github.com/PhileCMS/Phile/wiki/%5BHOW-TO%5D-Satisfy-installation-requirements.-CentOS-7-example)
+
+### Setup a Virtual Host in apache
 
 Set up a virtual host inside your `apache.conf`, and then restart apache:
 

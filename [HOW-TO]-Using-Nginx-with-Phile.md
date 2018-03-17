@@ -1,4 +1,6 @@
-### Using Phile from root
+# Using Phile with Nginx
+
+## Using Phile from root
 
 Use this if you plan to host Phile from http://yourdomain.com/ or the root of a subdomain.
 
@@ -10,7 +12,7 @@ An example Nginx config:
 ```
 
 
-### Using Phile from a subdirectory
+## Using Phile from a subdirectory
 
 Use this if you plan to host Phile from http://yourdomain.com/blog
 
@@ -25,7 +27,7 @@ An example Nginx config:
   }
 ```
 
-### Blocking access to files that users should not see
+## Blocking access to files that users should not see
 You should spend some time making sure that at least your config.php file cannot be accessed. Especially since it holds an encryption key.
 
 I think the following is a fairly comprehensive list of the files that you should block

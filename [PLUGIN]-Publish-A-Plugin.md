@@ -1,4 +1,4 @@
-## composer.json – Publish Using Composer
+# composer.json – Publish Using Composer
 
 We recommend to create a `composer.json` file for each plugin. we have created a composer installer for plugins, which make it easy to install plugins in the correct folder by a single line of code:
 
