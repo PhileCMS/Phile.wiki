@@ -21,6 +21,7 @@ If you create a plugin and like to share it with us and the community, feel free
 ## Development
 
 * [Phile Debug Bar](https://github.com/Schlaefer/phileDebugbar) - Adds PHP Debug Bar to Phile.
+* [Phile Whoops](https://github.com/Schlaefer/phileWhoops) - Adds Whoops error handler to Phile.
 
 ## Embed External Content
 
