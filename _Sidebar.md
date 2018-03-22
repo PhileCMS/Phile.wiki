@@ -3,6 +3,8 @@
 
 ### How-To
 * [Installation](%5BHOW-TO%5D-Installation)
+* [Configuration](%5BHOW-TO%5D-Configuration)
+* [Updating](%5BHOW-TO%5D-Updating)
 * [How-To Blog](%5BHOW-TO%5D-How-To-Blog)
 * [Pagination](%5BHOW-TO%5D-Pagination)
 * [Using Nginx](%5BHOW-TO%5D-Using-Nginx-with-Phile)

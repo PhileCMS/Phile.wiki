@@ -19,7 +19,8 @@ Utility::resolvePath();
 
 ```php
 // access in in config_loaded event:
-$config = $data['config']
+$config = $eventData['config'];
+…
 
 // DONT!
 Registry::get('Phile_Settings')
@@ -29,7 +30,9 @@ Registry::get('Phile_Settings')
 
 ```php
 // access in template_engine_registered event:
-$data['data'] 
+$templateVars = $eventData['data'];
+…
+$eventData['data'] = $myTemplateVars;
 
 // DONT!
 Registry::get('templateVars')

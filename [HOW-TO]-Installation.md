@@ -2,9 +2,8 @@
 
 ## Requirements
 
-* PHP `>=5.6.0`
-* If you're running Apache, `mod_rewrite` must be enabled
-
+* PHP 7.1.0+
+* a web server (if Apache then with `mod_rewrite` enabled)
 
 ## Download the Files
 
@@ -80,10 +79,9 @@ Make sure you turn the [Twig cache](https://github.com/PhileCMS/Phile/blob/maste
 
 Lastly, be sure to run `composer dump-autoload --optimize` so that composer can serve the optimized version of the autoloader. There is speculation that this could increase the performance of your site by ~20%.
 
-
 ## Additional Setup and Configuration
 
-### Run Phile on…
+### Specialized Setup for…
 
 - [Install Phile on CentOS 7](https://github.com/PhileCMS/Phile/wiki/%5BHOW-TO%5D-Satisfy-installation-requirements.-CentOS-7-example)
 

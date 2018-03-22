@@ -2,6 +2,8 @@
 
 If you create a plugin and like to share it with us and the community, feel free to add a link to your repository on this page. Please leave core-plugins on top in every category.
 
+If you're searching for plugins also checkout [github tags](https://github.com/topics/philecms) or [packagist](https://packagist.org/packages/phile-cms/plugin-installer-plugin/dependents).
+
 ## Admin & Backend
 
 * [PhileUsers](https://github.com/pschmitt/phileUsers) -- Users and rights management
@@ -49,6 +51,7 @@ If you create a plugin and like to share it with us and the community, feel free
 * [Phile Markdown Extra Extended](https://github.com/PhileCMS/phileMarkdownExtraExtended)
 
 ## CSS Pre-Processors
+
 * [Phile Less](https://github.com/sturple/phileLess) -- enabled CSS Less support. 
 
 ## Meta Information
@@ -82,7 +85,6 @@ If you create a plugin and like to share it with us and the community, feel free
 * [PhileAnalytics](https://github.com/pschmitt/phileAnalytics) -- Google Analytics code
 * [PhilePiwik](https://github.com/pschmitt/philePiwik) -- Configurable Piwik plugin (js + img tracking)
 * [Phile XML Sitemap-Plugin](https://github.com/PhileCMS/phileXMLSitemap)
-
 
 ## Compression
 

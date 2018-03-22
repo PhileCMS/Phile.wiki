@@ -46,5 +46,3 @@ Every plugin lives in its own namespace `Phile\Plugin\<vendor>\<package>`:
 	* `<package>` in lowerCamelCase must be the package folder `[2]`
 
 So in this case `Phile\Plugin\Mycompany\MyCoolPlugin`. Every additional class within this namespace and placed into `Classes/` is autoloaded.
-
-[Read on how to use events](https://github.com/PhileCMS/Phile/wiki/%5BDEVELOPER%5D-Event-System).
