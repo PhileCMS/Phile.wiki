@@ -76,6 +76,7 @@ If you're searching for plugins also checkout [github tags](https://github.com/t
 ## Template Engines
 
 * Phile-Template-Twig (default template engine, part of the core)
+    * [Twig-Filters-Plugin](https://github.com/PhileCMS/Twig-Filters-Plugin) - Additional Twig filters
 * [Template-Mthaml](https://bitbucket.org/jacmoe/templatemthaml) - write templates in HAML and let Twig render them
 * [Phile-Template-Smarty](https://github.com/PhileCMS/phileTemplateSmarty)
 * [Phile-Template-Lex](https://github.com/PhileCMS/phileTemplateLex)
@@ -94,9 +95,7 @@ If you're searching for plugins also checkout [github tags](https://github.com/t
 ## Misc
 
 * [Phile Custom Post Preview](https://github.com/Frodox/phileCustomPostPreview) -- Allow to customize length of the post-preview text (mainly useful for blog)
-* [Twig-Filters-Plugin](https://github.com/PhileCMS/Twig-Filters-Plugin)
 * [Phile RSS Feed](https://github.com/PhileCMS/phileRSSFeed)
-* [Phile Twig Shuffle](https://github.com/PhileCMS/phileTwigShuffle)
 * [Phile Folder Loop](https://github.com/PhileCMS/phileFolderLoop)
 * [Phile Simple Contact Form](https://github.com/Schlaefer/phileContactForm)
 * [Phile Logger](https://github.com/sturple/phileLogger) -- allows logging to be enabled during development and testing of other plugins. 
